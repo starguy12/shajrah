@@ -1,6 +1,4 @@
-<!DOCTYPE html>
-
-<html lang="en"><!-- ==========================================================================
+<!DOCTYPE html><html lang="en"><!-- ==========================================================================
      PROJECT: The Subha & Allah Rakhi Heritage Centennial Shajara
      TECHNOLOGY STACK ARCHITECTURE & MODULE ANNOTATIONS:
      - Markup: HTML5 Semantic Standards (header, main, section, nav, dialog/modal)
@@ -11,15 +9,15 @@
      - Deployment Target: Zero-Configuration Static Deployment (Vercel / GitHub Pages)
      ========================================================================== --><head>
 <!-- [TECHNOLOGY: HTML5 & Meta Standards] Responsive viewport, character encoding, SEO metadata -->
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="web_standard" name="shell-type"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="web_standard" name="shell-type">
 <title>The Subha &amp; Allah Rakhi Heritage — Family Shajara &amp; Lineage Archive</title>
 <!-- [TECHNOLOGY: Google Fonts CDN] Heirloom typography pairing (Playfair Display & Sans-serif) -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <!-- [TECHNOLOGY: Custom CSS & Print Media Queries] Print styles for 11x17 Reunion Poster & custom scrollbars -->
 <style>
     @layer base { 
@@ -169,12 +167,12 @@
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container relative">
 <!-- [TECH: Graphics & Visuals / Fixed Background Canvas] Full-viewport Ancestral Mughal Garden Landscape with subtle parchment overlay -->
-<img alt="Mughal Garden Landscape Background" class="fixed inset-0 w-full h-full object-cover object-center pointer-events-none -z-10 opacity-30 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida/ALJJyrAC_RHoaHKXBroXx-gxjBUbTLy10ETmlx0zaiTC87BmoHmHcgkaCPg8YCC_U4NgH8ySmoCi76OYHlpq_CDnCQFH9Jc3d-gmf1j47HmmJ8SqGeHAD_9jBDsFZrz49DEQHD5NjhxlhDFFKUVQHAjNoYUAVVilL3n-WkKviTz6MkwZvZRJByEwSOksSfvSjyk188aoCjCUORsnEvRYwTTd8OfAs_HFqg6zEmEhNJQl3Din"/>
+<img alt="Mughal Garden Landscape Background" class="fixed inset-0 w-full h-full object-cover object-center pointer-events-none -z-10 opacity-60 mix-blend-multiply transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcb5ZykBjHo_3wRdriY4NOm1LZ9-oszdQObzbfZ5hN0O9oaaMqdqKk3ZXs87TXFzx-KthZAnfixRERGngQGxrTf8byUDjSTiQtU9q2nP_pMVOvI_5ouc0oUGb6kSI1C8pS9fHgdacXU_wevVQ6LJBesQBbUcu5mjkKQAS7lynE-727RN60SlI2fMz-yD0uNNWWUPaoXhf-efJEy_9liInrBLmEup3lvEl3MUshFHkUyBJVD4uviAd4RA">
 <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
 <!-- Subtle warm archival gradient overlay keeping content crisp -->
-<div class="absolute inset-0 bg-gradient-to-b from-surface/85 via-surface/65 to-surface/90"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/75 via-[#fffbf7]/20 to-surface/75 pointer-events-none"></div>
 <!-- Floating transparent botanical SVG leaves across garden boughs -->
-<svg class="absolute inset-0 w-full h-full opacity-35 text-surface-tint fill-none pointer-events-none" preserveaspectratio="none" viewbox="0 0 1440 900">
+<svg class="absolute inset-0 w-full h-full opacity-35 text-surface-tint fill-none pointer-events-none" preserveAspectRatio="none" viewBox="0 0 1440 900">
 <!-- Branch Leaf cluster 1 -->
 <path d="M120 180 C 140 160, 160 170, 170 190 C 160 210, 130 205, 120 180 Z" fill="#2d5a27" opacity="0.32" transform="rotate(18 145 185)"></path>
 <path d="M145 185 Q 155 175 168 190" stroke="#183b2b" stroke-width="1.2"></path>
@@ -207,7 +205,7 @@
 <!-- Quick Search Bar -->
 <div class="relative flex items-center w-full md:w-72 lg:w-96">
 <span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span>
-<input class="w-full pl-10 pr-9 py-1.5 bg-surface-container-lowest/90 text-on-surface font-body-sm text-[13px] rounded-lg border border-outline-variant/60 shadow-2xs placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="globalSearchInput" oninput="searchLineageTree(this.value)" placeholder="Search ancestor or descendant..." type="search"/>
+<input class="w-full pl-10 pr-9 py-1.5 bg-surface-container-lowest/90 text-on-surface font-body-sm text-[13px] rounded-lg border border-outline-variant/60 shadow-2xs placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="globalSearchInput" oninput="searchLineageTree(this.value)" placeholder="Search ancestor or descendant..." type="search">
 <button class="hidden absolute right-2.5 text-outline hover:text-on-surface text-[16px] material-symbols-outlined" id="clearSearchBtn" onclick="clearSearch()">close</button>
 </div>
 <!-- Action Buttons: Contribute, Admin, Print -->
@@ -248,28 +246,9 @@
 </div>
 </div>
 <!-- ================= MAIN CONTENT (Soft Translucent Backdrop so Garden Trees Shine Through) ================= -->
-<main class="w-full pt-20 md:pt-24 pb-16 relative bg-surface/75 backdrop-blur-xs">
+<main class="w-full pt-20 md:pt-24 pb-16 relative backdrop-blur-xs">
 <!-- Hero / Archival Header -->
-<section class="w-full bg-surface-container-low/75 border-b border-surface-container-high/80 py-4 px-4 lg:px-6 mb-6">
-<div class="max-w-[1720px] mx-auto flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left">
-<div>
-<div class="flex items-center justify-center md:justify-start gap-1.5 text-secondary font-label-sm text-[11px] uppercase tracking-widest">
-<span class="material-symbols-outlined text-[15px]">verified</span>
-<span>Centennial Pedigree Roll • 6 Keystone Vertical Columns</span>
-</div>
-<h1 class="font-headline-md text-2xl lg:text-3xl text-primary font-bold tracking-tight mt-0.5">The Ancestral Shajara</h1>
-<p class="font-body-sm text-body-sm text-on-surface-variant max-w-3xl">
-  Complete multi-generational lineage organized into 6 vertical columns. Click any descendant card to expand its living, botanical tree modal with organic boughs and foliage.
-</p>
-</div>
-<div class="flex items-center gap-3 shrink-0">
-<div class="px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/60 text-label-md font-label-md text-secondary shadow-2xs flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-[18px]">family_history</span>
-<span id="totalLineageCounterBadge">6 Branches • 75+ Lineage Members</span>
-</div>
-</div>
-</div>
-</section>
+<section class="w-full bg-surface-container-low/40 backdrop-blur-sm border-b border-surface-container-high/80 py-4 px-4 lg:px-6 mb-6"><div class="max-w-[1720px] mx-auto flex flex-col md:flex-row items-center justify-between gap-3 text-center md:text-left"><div><div class="flex items-center justify-center md:justify-start gap-1.5 text-secondary font-label-sm text-[11px] uppercase tracking-widest"><span class="material-symbols-outlined text-[15px]">verified</span><span>Centennial Pedigree Roll • 6 Keystone Vertical Columns</span></div><h1 class="font-headline-md text-2xl lg:text-3xl text-primary font-bold tracking-tight mt-0.5">The Ancestral Shajara</h1><p class="font-body-sm text-body-sm text-on-surface-variant max-w-3xl">Complete multi-generational lineage organized into 6 vertical columns. Click any descendant card to expand its living, botanical tree modal with organic boughs and foliage.</p></div><div class="flex items-center gap-3 shrink-0"><div class="px-3 py-1.5 rounded-lg bg-surface-container-lowest/90 border border-outline-variant/60 text-label-md font-label-md text-secondary shadow-2xs flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">family_history</span><span id="totalLineageCounterBadge">6 Branches • 75+ Lineage Members</span></div></div></div></section>
 <!-- [TECH: Tailwind CSS Grid / Semantic Header] Origin Patriarch & Matriarch Keystone Soil -->
 <section class="max-w-[1720px] mx-auto px-4 lg:px-6 mb-3">
 <div class="flex flex-col items-center">
@@ -297,7 +276,7 @@
 </div>
 <!-- 6-Way Branching SVG Trunk Connector -->
 <div class="w-full max-w-[1600px] h-14 hidden xl:block pointer-events-none mt-1">
-<svg class="w-full h-full text-secondary/40 stroke-current fill-none" preserveaspectratio="none" viewbox="0 0 1200 60">
+<svg class="w-full h-full text-secondary/40 stroke-current fill-none" preserveAspectRatio="none" viewBox="0 0 1200 60">
 <!-- Vertical central drop from Root -->
 <path d="M 600 0 L 600 28" stroke-linecap="round" stroke-width="2.5"></path>
 <!-- Horizontal arterial line across all 6 columns -->
@@ -894,7 +873,7 @@
 </div>
 <!-- Roots spreading downwards into soil -->
 <div class="w-32 h-4 mx-auto flex items-center justify-center opacity-60">
-<svg class="w-full h-full text-secondary stroke-current fill-none" viewbox="0 0 100 15">
+<svg class="w-full h-full text-secondary stroke-current fill-none" viewBox="0 0 100 15">
 <path d="M50 0 Q40 8 20 14" stroke-width="1.5"></path>
 <path d="M50 0 Q50 9 50 15" stroke-width="2"></path>
 <path d="M50 0 Q60 8 80 14" stroke-width="1.5"></path>
@@ -942,7 +921,7 @@
 <form class="p-5 space-y-3.5 bg-surface text-on-surface" id="contributeForm" onsubmit="submitContributeRecord(event)">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Full Name of Relative *</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribName" placeholder="e.g. Tariq Mehmood, Fatima Zahra" required="" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribName" placeholder="e.g. Tariq Mehmood, Fatima Zahra" required="" type="text">
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
@@ -958,17 +937,17 @@
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Parent / Direct Ancestor</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribParent" placeholder="e.g. Aslam, Zarina, Akram, Fauzia" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribParent" placeholder="e.g. Aslam, Zarina, Akram, Fauzia" type="text">
 </div>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Date of Birth / Lifespan</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLifespan" placeholder="e.g. Born May 14, 1995 or Living" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLifespan" placeholder="e.g. Born May 14, 1995 or Living" type="text">
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Current City / Residence</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text">
 </div>
 </div>
 <div>
@@ -978,7 +957,7 @@
 <!-- Instant Live Preview Checkbox -->
 <div class="p-3 bg-secondary-container/20 border border-secondary/40 rounded-xl">
 <label class="flex items-center gap-2.5 cursor-pointer">
-<input checked="" class="w-4 h-4 text-primary rounded border-outline focus:ring-primary-container accent-primary" id="contribInstantLive" type="checkbox"/>
+<input checked="" class="w-4 h-4 text-primary rounded border-outline focus:ring-primary-container accent-primary" id="contribInstantLive" type="checkbox">
 <span class="text-xs font-bold text-primary flex items-center gap-1">
 <span>🌿 Save to Tree (Instant Live Preview)</span>
 <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] rounded uppercase font-semibold">Immediate Plant</span>
@@ -991,7 +970,7 @@
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Upload Photo / Archival Document</label>
 <div class="flex items-center gap-2">
-<input accept="image/*" class="w-full text-xs text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-surface-container-high file:text-primary hover:file:bg-surface-container-highest cursor-pointer border border-dashed border-outline-variant p-2 rounded-lg" id="contribFile" type="file"/>
+<input accept="image/*" class="w-full text-xs text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-surface-container-high file:text-primary hover:file:bg-surface-container-highest cursor-pointer border border-dashed border-outline-variant p-2 rounded-lg" id="contribFile" type="file">
 </div>
 </div>
 <!-- Success notification message container -->
@@ -1040,7 +1019,7 @@
 <p class="text-xs text-on-surface-variant max-w-sm mx-auto mt-1">Please enter the ancestral archive verification passcode (Hint: 1890) to manage pending genealogical rolls.</p>
 </div>
 <div class="max-w-xs mx-auto flex gap-2">
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg text-center tracking-widest font-mono focus:outline-none focus:ring-2 focus:ring-primary-container" id="adminPasscode" placeholder="Enter code (1890)" type="password"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg text-center tracking-widest font-mono focus:outline-none focus:ring-2 focus:ring-primary-container" id="adminPasscode" placeholder="Enter code (1890)" type="password">
 <button class="px-4 py-2 bg-primary text-on-primary text-xs font-semibold rounded-lg hover:bg-primary-container" onclick="verifyAdminPasscode()" type="button">Unlock</button>
 </div>
 <div class="hidden text-xs text-error font-medium" id="passcodeError">Incorrect passcode. Try again.</div>
@@ -2102,4 +2081,6 @@
       }
     });
 </script>
+
+
 </body></html>
