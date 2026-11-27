@@ -1,4 +1,6 @@
-<!DOCTYPE html><html lang="en"><!-- ==========================================================================
+<!DOCTYPE html>
+
+<html lang="en"><!-- ==========================================================================
      PROJECT: The Subha & Allah Rakhi Heritage Centennial Shajara
      TECHNOLOGY STACK ARCHITECTURE & MODULE ANNOTATIONS:
      - Markup: HTML5 Semantic Standards (header, main, section, nav, dialog/modal)
@@ -9,15 +11,15 @@
      - Deployment Target: Zero-Configuration Static Deployment (Vercel / GitHub Pages)
      ========================================================================== --><head>
 <!-- [TECHNOLOGY: HTML5 & Meta Standards] Responsive viewport, character encoding, SEO metadata -->
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<meta content="web_standard" name="shell-type">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="web_standard" name="shell-type"/>
 <title>The Subha &amp; Allah Rakhi Heritage — Family Shajara &amp; Lineage Archive</title>
 <!-- [TECHNOLOGY: Google Fonts CDN] Heirloom typography pairing (Playfair Display & Sans-serif) -->
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <!-- [TECHNOLOGY: Custom CSS & Print Media Queries] Print styles for 11x17 Reunion Poster & custom scrollbars -->
 <style>
     @layer base { 
@@ -167,12 +169,12 @@
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container relative">
 <!-- [TECH: Graphics & Visuals / Fixed Background Canvas] Full-viewport Ancestral Mughal Garden Landscape with subtle parchment overlay -->
-<img alt="Mughal Garden Landscape Background" class="fixed inset-0 w-full h-full object-cover object-center pointer-events-none -z-10 opacity-60 mix-blend-multiply transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcb5ZykBjHo_3wRdriY4NOm1LZ9-oszdQObzbfZ5hN0O9oaaMqdqKk3ZXs87TXFzx-KthZAnfixRERGngQGxrTf8byUDjSTiQtU9q2nP_pMVOvI_5ouc0oUGb6kSI1C8pS9fHgdacXU_wevVQ6LJBesQBbUcu5mjkKQAS7lynE-727RN60SlI2fMz-yD0uNNWWUPaoXhf-efJEy_9liInrBLmEup3lvEl3MUshFHkUyBJVD4uviAd4RA">
+<img alt="Mughal Garden Landscape Background" class="fixed inset-0 w-full h-full object-cover object-center pointer-events-none -z-10 opacity-60 mix-blend-multiply transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcb5ZykBjHo_3wRdriY4NOm1LZ9-oszdQObzbfZ5hN0O9oaaMqdqKk3ZXs87TXFzx-KthZAnfixRERGngQGxrTf8byUDjSTiQtU9q2nP_pMVOvI_5ouc0oUGb6kSI1C8pS9fHgdacXU_wevVQ6LJBesQBbUcu5mjkKQAS7lynE-727RN60SlI2fMz-yD0uNNWWUPaoXhf-efJEy_9liInrBLmEup3lvEl3MUshFHkUyBJVD4uviAd4RA"/>
 <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
 <!-- Subtle warm archival gradient overlay keeping content crisp -->
 <div class="absolute inset-0 bg-gradient-to-b from-surface/75 via-[#fffbf7]/20 to-surface/75 pointer-events-none"></div>
 <!-- Floating transparent botanical SVG leaves across garden boughs -->
-<svg class="absolute inset-0 w-full h-full opacity-35 text-surface-tint fill-none pointer-events-none" preserveAspectRatio="none" viewBox="0 0 1440 900">
+<svg class="absolute inset-0 w-full h-full opacity-35 text-surface-tint fill-none pointer-events-none" preserveaspectratio="none" viewbox="0 0 1440 900">
 <!-- Branch Leaf cluster 1 -->
 <path d="M120 180 C 140 160, 160 170, 170 190 C 160 210, 130 205, 120 180 Z" fill="#2d5a27" opacity="0.32" transform="rotate(18 145 185)"></path>
 <path d="M145 185 Q 155 175 168 190" stroke="#183b2b" stroke-width="1.2"></path>
@@ -205,7 +207,7 @@
 <!-- Quick Search Bar -->
 <div class="relative flex items-center w-full md:w-72 lg:w-96">
 <span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span>
-<input class="w-full pl-10 pr-9 py-1.5 bg-surface-container-lowest/90 text-on-surface font-body-sm text-[13px] rounded-lg border border-outline-variant/60 shadow-2xs placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="globalSearchInput" oninput="searchLineageTree(this.value)" placeholder="Search ancestor or descendant..." type="search">
+<input class="w-full pl-10 pr-9 py-1.5 bg-surface-container-lowest/90 text-on-surface font-body-sm text-[13px] rounded-lg border border-outline-variant/60 shadow-2xs placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="globalSearchInput" oninput="searchLineageTree(this.value)" placeholder="Search ancestor or descendant..." type="search"/>
 <button class="hidden absolute right-2.5 text-outline hover:text-on-surface text-[16px] material-symbols-outlined" id="clearSearchBtn" onclick="clearSearch()">close</button>
 </div>
 <!-- Action Buttons: Contribute, Admin, Print -->
@@ -276,7 +278,7 @@
 </div>
 <!-- 6-Way Branching SVG Trunk Connector -->
 <div class="w-full max-w-[1600px] h-14 hidden xl:block pointer-events-none mt-1">
-<svg class="w-full h-full text-secondary/40 stroke-current fill-none" preserveAspectRatio="none" viewBox="0 0 1200 60">
+<svg class="w-full h-full text-secondary/40 stroke-current fill-none" preserveaspectratio="none" viewbox="0 0 1200 60">
 <!-- Vertical central drop from Root -->
 <path d="M 600 0 L 600 28" stroke-linecap="round" stroke-width="2.5"></path>
 <!-- Horizontal arterial line across all 6 columns -->
@@ -308,81 +310,87 @@
 </div>
 <div class="p-2.5 space-y-2 flex-1 branch-cards-container" id="cards-branch-1">
 <!-- Nasir Din -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('nasir-din')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-nasir-din" onclick="openDescendantModal('nasir-din')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Nasir Din</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1921 – Oct 2005 • m. Baji Riaz</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-nasir-din">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Lalo</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Tony</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Mazhar</span>
 </div>
 </button>
 <!-- Abdul Rehman [R-1] -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('abdul-rehman')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-abdul-rehman" onclick="openDescendantModal('abdul-rehman')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Abdul Rehman [R-1]</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1930 – Oct 27, 2012</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-abdul-rehman">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Uzma</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Amir</span>
 <span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+4 more</span>
 </div>
 </button>
 <!-- Zarina -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('zarina')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-zarina" onclick="openDescendantModal('zarina')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Zarina</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1933 – 2006 • m. Afzaal Rana</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-zarina">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Jamal Rana</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Samina</span>
 <span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+4 gr.children</span>
 </div>
 </button>
 <!-- Abdul Qadeer -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('abdul-qadeer')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-abdul-qadeer" onclick="openDescendantModal('abdul-qadeer')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Abdul Qadeer</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1935 – Present • m. Maqsooda</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-abdul-qadeer">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Goher Qadeer</span>
 </div>
 </button>
 <!-- Abdul Qayum (Distinct) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('abdul-qayum-b1')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-abdul-qayum-b1" onclick="openDescendantModal('abdul-qayum-b1')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Abdul Qayum</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct Individual Entry</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-abdul-qayum-b1">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Hafiz (Distinct) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('hafiz-b1')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-hafiz-b1" onclick="openDescendantModal('hafiz-b1')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Hafiz</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct Record (Branch 1)</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-hafiz-b1">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Shamshad -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('shamshad')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-shamshad" onclick="openDescendantModal('shamshad')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Shamshad</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Jan 6, 1942 – Present</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-shamshad">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 </div>
 </div>
@@ -399,68 +407,76 @@
 </div>
 <div class="p-2.5 space-y-2 flex-1 branch-cards-container" id="cards-branch-2">
 <!-- Razia Begum (Gia) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('razia-begum')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-razia-begum" onclick="openDescendantModal('razia-begum')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Razia Begum (Gia)</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Apr 12, 2024 • m. Khair-Din</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-razia-begum">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Nasir-Din</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Gogi</span>
 <span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+4 more</span>
 </div>
 </button>
 <!-- Apa Anwar -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('apa-anwar')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-apa-anwar" onclick="openDescendantModal('apa-anwar')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Apa Anwar</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed circa 2019</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-apa-anwar">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Shaukat -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('shaukat')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-shaukat" onclick="openDescendantModal('shaukat')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Shaukat</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Nov 21, 2022</p>
-<div class="mt-2">
+<div class="mt-2" id="pill-tags-shaukat">
 <span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">Children On File</span>
 </div>
 </button>
 <!-- Phima (Naseem) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('phima-naseem')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-phima-naseem" onclick="openDescendantModal('phima-naseem')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Phima (Naseem)</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Feb 12, 2016</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-phima-naseem">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Bia Baqi -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('bia-baqi')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-bia-baqi" onclick="openDescendantModal('bia-baqi')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Bia Baqi</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1942 – 1982</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-bia-baqi">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Hamida -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('hamida')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-hamida" onclick="openDescendantModal('hamida')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Hamida</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1941 – Mar 2009</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-hamida">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 </div>
 </div>
-<!-- Column 3: Branch 3 (Sardar Begum) with individual descendant cards -->
+<!-- Column 3: Branch 3 (Sardar Begum) with EXACT 7 direct child cards of Sardar Begum ONLY -->
 <div class="branch-column bg-surface-container-lowest/90 backdrop-blur-xs border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-3">
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
 <div class="flex items-center justify-between">
@@ -469,89 +485,95 @@
 </div>
 <h3 class="font-headline-sm text-base text-surface-bright font-bold mt-1">Branch 3: Sardar Begum</h3>
 <p class="text-xs text-primary-fixed-dim/90 font-medium">1916 – 2001 • m. Ismael</p>
-<span class="text-[11px] text-secondary-fixed font-semibold mt-1 inline-block">7 Direct Sub-Lines</span>
+<span class="text-[11px] text-secondary-fixed font-semibold mt-1 inline-block">7 Direct Children</span>
 </div>
 <div class="p-2.5 space-y-2 flex-1 branch-cards-container" id="cards-branch-3">
-<!-- Aslam -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('aslam')" type="button">
+<!-- 1. Aslam (Direct child 1 of Sardar Begum; father of Imran, Shahzia, Rizwan, Fauzia) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-aslam" onclick="openDescendantModal('aslam')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Aslam</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Jan 9, 1938 – Aug 29, 2024</p>
-<div class="mt-2 flex flex-wrap gap-1">
-<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Imran (1968)</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-aslam">
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Imran</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Shahzia</span>
-<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+7 gr.children</span>
+<span class="px-1.5 py-0.5 bg-secondary-container text-on-secondary-container text-[10px] rounded font-bold border border-secondary/40">Rizwan</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Fauzia</span>
+<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded" id="tag-aslam-more">+7 gr.children</span>
 </div>
 </button>
-<!-- Akram -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('akram')" type="button">
+<!-- 2. Akram (Direct child 2 of Sardar Begum) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-akram" onclick="openDescendantModal('akram')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Akram</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1944 – 2014</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-akram">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Shumaila</span>
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Kashif</span>
 <span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+3 more</span>
 </div>
 </button>
-<!-- Jahanghir -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('jahanghir')" type="button">
-<div class="flex items-start justify-between">
-<span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Jahanghir</span>
-<span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
-</div>
-<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Mar 31, 2019</p>
-<div class="mt-2 flex flex-wrap gap-1">
-<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Irfan</span>
-<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">Inayah (2012)</span>
-</div>
-</button>
-<!-- Munir -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('munir')" type="button">
-<div class="flex items-start justify-between">
-<span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Munir</span>
-<span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
-</div>
-<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Jan 4, 2023</p>
-<div class="mt-2 flex flex-wrap gap-1">
-<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Afraz (1984)</span>
-<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">Sufyan &amp; Aqsa</span>
-</div>
-</button>
-<!-- Naseem -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('naseem-b3')" type="button">
-<div class="flex items-start justify-between">
-<span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Naseem</span>
-<span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
-</div>
-<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Feb 18, 2024</p>
-<div class="mt-2 flex flex-wrap gap-1">
-<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Saima</span>
-<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Jonny</span>
-<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+3 more</span>
-</div>
-</button>
-<!-- Saleem (Distinct) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('saleem')" type="button">
+<!-- 3. Saleem (Direct child 3 of Sardar Begum) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-saleem" onclick="openDescendantModal('saleem')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Saleem</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct individual record</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-saleem">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
-<!-- Parveen (Distinct) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('parveen')" type="button">
+<!-- 4. Jahanghir (Direct child 4 of Sardar Begum) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-jahanghir" onclick="openDescendantModal('jahanghir')" type="button">
+<div class="flex items-start justify-between">
+<span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Jahanghir</span>
+<span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Mar 31, 2019</p>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-jahanghir">
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Irfan</span>
+<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">Inayah (2012)</span>
+</div>
+</button>
+<!-- 5. Munir (Direct child 5 of Sardar Begum) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-munir" onclick="openDescendantModal('munir')" type="button">
+<div class="flex items-start justify-between">
+<span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Munir</span>
+<span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Jan 4, 2023</p>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-munir">
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Afraz (1984)</span>
+<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">Sufyan &amp; Aqsa</span>
+</div>
+</button>
+<!-- 6. Parveen (Direct child 6 of Sardar Begum) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-parveen" onclick="openDescendantModal('parveen')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Parveen</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Dec 6, 2025</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-parveen">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
+</button>
+<!-- 7. Naseem (Direct child 7 of Sardar Begum) -->
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-naseem-b3" onclick="openDescendantModal('naseem-b3')" type="button">
+<div class="flex items-start justify-between">
+<span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Naseem</span>
+<span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
+</div>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Feb 18, 2024</p>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-naseem-b3">
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Saima</span>
+<span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Jonny</span>
+<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded">+3 more</span>
+</div>
 </button>
 </div>
 </div>
@@ -568,58 +590,70 @@
 </div>
 <div class="p-2.5 space-y-2 flex-1 branch-cards-container" id="cards-branch-4">
 <!-- Riaz -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('riaz-b4')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-riaz-b4" onclick="openDescendantModal('riaz-b4')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Riaz</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct individual line</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-riaz-b4">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Abdul Qayum (Distinct) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('abdul-qayum-b4')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-abdul-qayum-b4" onclick="openDescendantModal('abdul-qayum-b4')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Abdul Qayum</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Branch 4 Registered Record</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-abdul-qayum-b4">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Musarat -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('musarat')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-musarat" onclick="openDescendantModal('musarat')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Musarat</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Oct 17, 2021</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-musarat">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Riffat -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('riffat')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-riffat" onclick="openDescendantModal('riffat')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Riffat</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct individual line</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-riffat">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Ejaz -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('ejaz')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-ejaz" onclick="openDescendantModal('ejaz')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Ejaz</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct individual line</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-ejaz">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Abdul Hayee -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('abdul-hayee')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-abdul-hayee" onclick="openDescendantModal('abdul-hayee')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Abdul Hayee</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Distinct individual line</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-abdul-hayee">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 </div>
 </div>
@@ -636,60 +670,70 @@
 </div>
 <div class="p-2.5 space-y-2 flex-1 branch-cards-container" id="cards-branch-5">
 <!-- Zamurd (Hafiz) -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('zamurd-hafiz')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-zamurd-hafiz" onclick="openDescendantModal('zamurd-hafiz')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Zamurd (Hafiz)</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1947 – Apr 9, 2025</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-zamurd-hafiz">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Hafeez -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('hafeez-b5')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-hafeez-b5" onclick="openDescendantModal('hafeez-b5')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Hafeez</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Apr 15, 2008</p>
-<div class="mt-2 flex flex-wrap gap-1">
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-hafeez-b5">
 <span class="px-1.5 py-0.5 bg-surface-container-highest text-on-surface-variant text-[10px] rounded">Hassan Hafeez (1996)</span>
 </div>
 </button>
 <!-- Dilawar Hussain -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('dilawar-hussain')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-dilawar-hussain" onclick="openDescendantModal('dilawar-hussain')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Dilawar Hussain</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Jun 6, 2014</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-dilawar-hussain">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Jamshaid -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('jamshaid')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-jamshaid" onclick="openDescendantModal('jamshaid')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Jamshaid</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Active lineage member</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-jamshaid">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Tahir Hussain -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('tahir-hussain')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-tahir-hussain" onclick="openDescendantModal('tahir-hussain')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Tahir Hussain</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">Passed Nov 8, 2011</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-tahir-hussain">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 <!-- Neelam -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('neelam')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-neelam" onclick="openDescendantModal('neelam')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">Neelam</span>
 <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">schema</span>
 </div>
 <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">1956 – Present</p>
-<span class="text-[11px] text-secondary font-semibold mt-1 inline-block">View Botanical Tree →</span>
+<div class="mt-2 flex flex-wrap gap-1" id="pill-tags-neelam">
+<span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+</div>
 </button>
 </div>
 </div>
@@ -709,7 +753,7 @@
   1st Alliance Children
 </div>
 <!-- Munawar -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('munawar')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-munawar" onclick="openDescendantModal('munawar')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Munawar</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -717,7 +761,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Son Line • 1st Household</p>
 </button>
 <!-- Jamila -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('jamila')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-jamila" onclick="openDescendantModal('jamila')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Jamila</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -725,7 +769,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Daughter Line</p>
 </button>
 <!-- Bushra -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('bushra')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-bushra" onclick="openDescendantModal('bushra')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Bushra</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -733,7 +777,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Daughter Line</p>
 </button>
 <!-- Yasmin -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('yasmin')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-yasmin" onclick="openDescendantModal('yasmin')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Yasmin</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -741,7 +785,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Daughter Line</p>
 </button>
 <!-- Rubina -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('rubina')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-rubina" onclick="openDescendantModal('rubina')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Rubina</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -752,7 +796,7 @@
   2nd Wife (Khursheed) Lines
 </div>
 <!-- Saeeda -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('saeeda')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-saeeda" onclick="openDescendantModal('saeeda')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Saeeda</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -760,7 +804,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Daughter Line</p>
 </button>
 <!-- Sajda -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('sajda')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-sajda" onclick="openDescendantModal('sajda')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Sajda</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -768,7 +812,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Daughter Line</p>
 </button>
 <!-- Zulfiqar -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('zulfiqar')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-zulfiqar" onclick="openDescendantModal('zulfiqar')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Zulfiqar</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -776,7 +820,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Son Line</p>
 </button>
 <!-- Falaq Sher -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('falaq-sher')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-falaq-sher" onclick="openDescendantModal('falaq-sher')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Falaq Sher</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -784,7 +828,7 @@
 <p class="font-body-sm text-[11px] text-on-surface-variant">Son Line</p>
 </button>
 <!-- Abid Ali -->
-<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" onclick="openDescendantModal('abid-ali')" type="button">
+<button class="descendant-node-pill w-full text-left bg-surface-container-low hover:bg-surface-container p-2 rounded-lg border border-outline-variant/40 hover:border-secondary/60 transition-all group relative block" id="pill-card-abid-ali" onclick="openDescendantModal('abid-ali')" type="button">
 <div class="flex items-start justify-between">
 <span class="font-title-lg text-[13px] text-primary group-hover:text-primary-container font-bold">Abid Ali</span>
 <span class="material-symbols-outlined text-secondary text-[16px]">schema</span>
@@ -832,6 +876,7 @@
 <div class="flex flex-wrap items-center gap-2">
 <span class="px-2.5 py-0.5 bg-surface-container-high font-label-md text-label-md text-on-surface rounded-full font-medium" id="modalLifespanBadge">Lifespan</span>
 <span class="px-2.5 py-0.5 bg-secondary-container text-on-secondary-container font-label-md text-label-md rounded-full font-semibold" id="modalBranchBadge">Branch</span>
+<span class="px-2 py-0.5 bg-primary-fixed text-on-primary-fixed font-label-md text-[11px] rounded-full hidden" id="modalParentBreadcrumb"></span>
 </div>
 <p class="font-body-md text-xs sm:text-sm text-on-surface-variant mt-1.5 font-medium" id="modalSpouseDetails">Details...</p>
 </div>
@@ -862,18 +907,18 @@
 <div class="flex-1 min-w-0">
 <div class="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-secondary-fixed">
 <span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
-<span>Sub-Tree Ancestral Trunk</span>
+<span id="trunkRoleLabel">Sub-Tree Ancestral Trunk</span>
 </div>
 <h4 class="font-headline-sm text-lg sm:text-xl text-surface-bright font-bold truncate" id="trunkPersonName">Subject Ancestor</h4>
 <p class="text-[11px] text-primary-fixed-dim/90 italic truncate" id="trunkLifespan">Lifespan Record</p>
 </div>
 <div class="text-right shrink-0">
-<span class="px-2 py-0.5 rounded bg-primary-container text-primary-fixed-dim text-[10px] font-bold uppercase">Root P1</span>
+<span class="px-2 py-0.5 rounded bg-primary-container text-primary-fixed-dim text-[10px] font-bold uppercase" id="trunkBadgeTag">Root P1</span>
 </div>
 </div>
 <!-- Roots spreading downwards into soil -->
 <div class="w-32 h-4 mx-auto flex items-center justify-center opacity-60">
-<svg class="w-full h-full text-secondary stroke-current fill-none" viewBox="0 0 100 15">
+<svg class="w-full h-full text-secondary stroke-current fill-none" viewbox="0 0 100 15">
 <path d="M50 0 Q40 8 20 14" stroke-width="1.5"></path>
 <path d="M50 0 Q50 9 50 15" stroke-width="2"></path>
 <path d="M50 0 Q60 8 80 14" stroke-width="1.5"></path>
@@ -888,7 +933,7 @@
       To append new leaves or foliage, use the "Contribute Record" tool in the header.
     </p>
 <div class="flex items-center gap-2">
-<button class="px-3 py-1.5 bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container font-label-md text-xs font-semibold rounded-lg transition-colors flex items-center gap-1" onclick="openContributeModal(); closeDescendantModal();" type="button">
+<button class="px-3 py-1.5 bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container font-label-md text-xs font-semibold rounded-lg transition-colors flex items-center gap-1" id="modalSproutLeafBtn" onclick="openContributeModalForCurrentPerson()" type="button">
 <span class="material-symbols-outlined text-[15px]">eco</span>
 <span>Sprout New Leaf</span>
 </button>
@@ -921,12 +966,12 @@
 <form class="p-5 space-y-3.5 bg-surface text-on-surface" id="contributeForm" onsubmit="submitContributeRecord(event)">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Full Name of Relative *</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribName" placeholder="e.g. Tariq Mehmood, Fatima Zahra" required="" type="text">
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribName" placeholder="e.g. Shahir Ali, Fatima Zahra" required="" type="text"/>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Parent Branch *</label>
-<select class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribBranch" required="">
+<select class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribBranch" onchange="populateParentDropdown(this.value)" required="">
 <option value="Branch 1: Hussain Bibi">Branch 1: Hussain Bibi</option>
 <option value="Branch 2: Hassan Bibi">Branch 2: Hassan Bibi</option>
 <option selected="" value="Branch 3: Sardar Begum">Branch 3: Sardar Begum</option>
@@ -936,28 +981,31 @@
 </select>
 </div>
 <div>
-<label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Parent / Direct Ancestor</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribParent" placeholder="e.g. Aslam, Zarina, Akram, Fauzia" type="text">
+<label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Parent / Direct Ancestor *</label>
+<select class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container font-medium" id="contribParentSelect" onchange="syncParentInput(this.value)">
+<!-- Populated dynamically with all ancestral candidates in branch -->
+</select>
+<input class="hidden" id="contribParent" type="text" value="Aslam"/>
 </div>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Date of Birth / Lifespan</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLifespan" placeholder="e.g. Born May 14, 1995 or Living" type="text">
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLifespan" placeholder="e.g. Born May 14, 1995 or Living" type="text"/>
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Current City / Residence</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text">
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text"/>
 </div>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Spouse / Partner Name</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribSpouse" placeholder="e.g. Spouse / Matrimonial Partner" type="text">
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribSpouse" placeholder="e.g. Spouse / Matrimonial Partner" type="text"/>
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Children / Offspring (Comma-separated)</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribChildren" placeholder="e.g. Child 1 (b. 2005), Child 2 (b. 2008)" type="text">
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribChildren" placeholder="e.g. Child 1 (b. 2010), Child 2 (b. 2014)" type="text"/>
 </div>
 </div><div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Archival Notes &amp; Lineage Details</label>
@@ -966,18 +1014,18 @@
 <!-- Instant Live Preview Checkbox -->
 <div class="p-3 bg-secondary-container/20 border border-secondary/40 rounded-xl">
 <label class="flex items-center gap-2.5 cursor-pointer">
-<input checked="" class="w-4 h-4 text-primary rounded border-outline focus:ring-primary-container accent-primary" id="contribInstantLive" type="checkbox">
+<input checked="" class="w-4 h-4 text-primary rounded border-outline focus:ring-primary-container accent-primary" id="contribInstantLive" type="checkbox"/>
 <span class="text-xs font-bold text-primary flex items-center gap-1">
-<span>🌿 Save to Tree (Instant Live Preview)</span>
+<span>🌿 Save to Tree (Attaches to Chosen Ancestor)</span>
 <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] rounded uppercase font-semibold">Immediate Plant</span>
 </span>
 </label>
-<p class="text-[11px] text-on-surface-variant mt-1 pl-6">Immediately adds the relative to their branch column with their offspring, attaches them to their botanical canopy, and preserves them in your local browser store!</p>
+<p class="text-[11px] text-on-surface-variant mt-1 pl-6">Nests the relative directly under their parent ancestor's botanical canopy (e.g. Rizwan Aslam or Aslam) and updates the lineage counter without cluttering the 6 top-level founder cards!</p>
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Upload Photo / Archival Document</label>
 <div class="flex items-center gap-2">
-<input accept="image/*" class="w-full text-xs text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-surface-container-high file:text-primary hover:file:bg-surface-container-highest cursor-pointer border border-dashed border-outline-variant p-2 rounded-lg" id="contribFile" type="file">
+<input accept="image/*" class="w-full text-xs text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-surface-container-high file:text-primary hover:file:bg-surface-container-highest cursor-pointer border border-dashed border-outline-variant p-2 rounded-lg" id="contribFile" type="file"/>
 </div>
 </div>
 <!-- Success notification message container -->
@@ -986,7 +1034,7 @@
 <span class="material-symbols-outlined text-[18px]">task_alt</span>
 <span>Record Planted Successfully!</span>
 </div>
-  Relative has been inserted onto the live shajara tree and queued in the custodian archive.
+  Relative has been nestled into their ancestral bough and queued in the custodian archive.
 </div>
 <div class="pt-2 flex items-center justify-end gap-2">
 <button class="px-4 py-2 bg-surface-container-high hover:bg-surface-container-highest text-on-surface text-xs font-semibold rounded-lg" onclick="closeContributeModal()" type="button">Cancel</button>
@@ -1026,7 +1074,7 @@
 <p class="text-xs text-on-surface-variant max-w-sm mx-auto mt-1">Please enter the ancestral archive verification passcode (Hint: 1890) to manage pending genealogical rolls.</p>
 </div>
 <div class="max-w-xs mx-auto flex gap-2">
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg text-center tracking-widest font-mono focus:outline-none focus:ring-2 focus:ring-primary-container" id="adminPasscode" placeholder="Enter code (1890)" type="password">
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg text-center tracking-widest font-mono focus:outline-none focus:ring-2 focus:ring-primary-container" id="adminPasscode" placeholder="Enter code (1890)" type="password"/>
 <button class="px-4 py-2 bg-primary text-on-primary text-xs font-semibold rounded-lg hover:bg-primary-container" onclick="verifyAdminPasscode()" type="button">Unlock</button>
 </div>
 <div class="hidden text-xs text-error font-medium" id="passcodeError">Incorrect passcode. Try again.</div>
@@ -1068,201 +1116,52 @@
 <span>Botanical Tree &amp; Multi-Tier Branching Archive</span>
 </div>
 </div>
-</footer><script id="contribute-children-enhancement">
-(function() {
-  // Override submitContributeRecord to capture contribSpouse and contribChildren
-  window.submitContributeRecord = function(e) {
-    e.preventDefault();
-    const name = document.getElementById('contribName').value.trim();
-    const branch = document.getElementById('contribBranch').value;
-    const parent = document.getElementById('contribParent').value.trim();
-    const lifespan = document.getElementById('contribLifespan').value.trim();
-    const location = document.getElementById('contribLocation').value.trim();
-    const spouseInput = document.getElementById('contribSpouse') ? document.getElementById('contribSpouse').value.trim() : '';
-    const childrenInput = document.getElementById('contribChildren') ? document.getElementById('contribChildren').value.trim() : '';
-    const notes = document.getElementById('contribNotes').value.trim();
-    const isInstantLive = document.getElementById('contribInstantLive').checked;
-    const fileInput = document.getElementById('contribFile');
-
-    // Parse comma-delimited children into structured objects
-    let parsedChildren = [];
-    if (childrenInput) {
-      parsedChildren = childrenInput.split(',').map(item => item.trim()).filter(Boolean).map(item => {
-        const match = item.match(/^(.*?)\s*\((.*?)\)$/);
-        if (match) {
-          return { name: match[1].trim(), lifespan: match[2].trim(), grandchildren: [] };
-        }
-        return { name: item, lifespan: 'Offspring Line', grandchildren: [] };
-      });
-    }
-
-    const processSubmission = (photoData = null) => {
-      const uniqueId = 'rel_' + Date.now();
-      const record = {
-        id: uniqueId,
-        name,
-        branch,
-        parent: parent || 'Family Root',
-        lifespan: lifespan || 'Living Lineage Member',
-        location: location || 'Punjab Heritage',
-        spouse: spouseInput || '',
-        childrenRaw: childrenInput || '',
-        children: parsedChildren,
-        notes: notes || 'Contributed family record',
-        photoAttached: photoData ? true : false,
-        dateSubmitted: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-      };
-
-      const adminQueue = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
-      adminQueue.unshift(record);
-      localStorage.setItem('shajara_contributions', JSON.stringify(adminQueue));
-      if (typeof updatePendingBadge === 'function') updatePendingBadge();
-
-      if (isInstantLive) {
-        plantLiveRelativeIntoTree(record, true);
-      }
-
-      const successEl = document.getElementById('contribSuccessMsg');
-      if (successEl) successEl.classList.remove('hidden');
-      document.getElementById('contributeForm').reset();
-
-      setTimeout(() => {
-        closeContributeModal();
-        showLiveAlertBanner(`🌿 Success! ${name} and ${parsedChildren.length > 0 ? parsedChildren.length + ' offspring' : 'lineage'} planted into ${branch}.`);
-      }, 1000);
-    };
-
-    if (fileInput && fileInput.files && fileInput.files[0]) {
-      const reader = new FileReader();
-      reader.onload = function(evt) { processSubmission(evt.target.result); };
-      reader.onerror = function() { processSubmission(null); };
-      reader.readAsDataURL(fileInput.files[0]);
-    } else {
-      processSubmission(null);
-    }
-  };
-
-  // Enhanced plantLiveRelativeIntoTree honoring offspring and spouse
-  window.plantLiveRelativeIntoTree = function(record, isNewSprout = false) {
-    let spouseText = record.spouse ? `Married to ${record.spouse}` : '';
-    if (record.parent && record.parent !== 'Family Root') {
-      spouseText = (spouseText ? spouseText + ' • ' : '') + `Offspring of ${record.parent}`;
-    }
-    if (record.location) {
-      spouseText = (spouseText ? spouseText + ' • ' : '') + record.location;
-    }
-
-    const nodeChildren = Array.isArray(record.children) && record.children.length > 0 
-      ? record.children 
-      : (record.childrenRaw ? record.childrenRaw.split(',').map(s => ({ name: s.trim(), lifespan: 'Documented Line', grandchildren: [] })) : []);
-
-    DESCENDANTS_DATA[record.id] = {
-      name: record.name,
-      lifespan: record.lifespan,
-      branch: record.branch,
-      spouse: spouseText || 'Living Lineage Member',
-      notes: record.notes,
-      children: nodeChildren
-    };
-
-    // Also link to parent node if found
-    if (record.parent) {
-      const pMatch = Object.keys(DESCENDANTS_DATA).find(k => 
-        DESCENDANTS_DATA[k].name.toLowerCase() === record.parent.toLowerCase()
-      );
-      if (pMatch && DESCENDANTS_DATA[pMatch]) {
-        if (!DESCENDANTS_DATA[pMatch].children) DESCENDANTS_DATA[pMatch].children = [];
-        const alreadyExists = DESCENDANTS_DATA[pMatch].children.some(c => c.name.toLowerCase() === record.name.toLowerCase());
-        if (!alreadyExists) {
-          DESCENDANTS_DATA[pMatch].children.push({
-            name: record.name,
-            lifespan: record.lifespan,
-            grandchildren: nodeChildren
-          });
-        }
-      }
-    }
-
-    const colNum = getColumnNumberFromBranch(record.branch);
-    const container = document.getElementById(`cards-branch-${colNum}`);
-
-    if (container) {
-      const cardBtn = document.createElement('button');
-      cardBtn.type = 'button';
-      cardBtn.onclick = () => openDescendantModal(record.id);
-      cardBtn.className = `descendant-node-pill w-full text-left bg-gradient-to-r from-secondary-container/20 to-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border-2 border-secondary/70 hover:border-secondary transition-all group relative block ${isNewSprout ? 'ring-2 ring-secondary pulse-leaf' : ''}`;
-      cardBtn.id = `live-card-${record.id}`;
-
-      const childPills = nodeChildren.length > 0 
-        ? `<div class="mt-2 flex flex-wrap gap-1">${nodeChildren.slice(0, 3).map(c => `<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded font-medium">${c.name}</span>`).join('')}${nodeChildren.length > 3 ? `<span class="px-1.5 py-0.5 bg-surface-container-highest text-[10px] rounded">+${nodeChildren.length - 3} more</span>` : ''}</div>`
-        : '';
-
-      cardBtn.innerHTML = `
-        <div class="flex items-start justify-between">
-          <div class="flex items-center gap-1.5">
-            <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">${record.name}</span>
-            <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] font-bold rounded uppercase">🌿 NEW</span>
-          </div>
-          <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">park</span>
-        </div>
-        <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">${record.lifespan}${record.spouse ? ` • m. ${record.spouse}` : ''}</p>
-        ${childPills}
-        <div class="mt-2 flex items-center justify-between border-t border-secondary/20 pt-1.5">
-          <span class="text-[10px] text-secondary font-semibold">${nodeChildren.length > 0 ? `${nodeChildren.length} Child Bough${nodeChildren.length === 1 ? '' : 's'}` : 'Direct Planted Leaf'}</span>
-          <span class="text-[11px] text-secondary font-bold">View Tree →</span>
-        </div>
-      `;
-
-      container.insertBefore(cardBtn, container.firstChild);
-    }
-
-    if (isNewSprout) {
-      const liveList = JSON.parse(localStorage.getItem('shajrah_live_relatives') || '[]');
-      liveList.unshift(record);
-      localStorage.setItem('shajrah_live_relatives', JSON.stringify(liveList));
-      if (typeof updateTotalLineageCounter === 'function') updateTotalLineageCounter();
-    }
-  };
-})();
-</script>
+</footer>
 <!-- ==========================================================================
      [TECHNOLOGY: Vanilla JavaScript (ES6+) Application Logic & Botanical State Engine]
      - Modular client-side architecture without external framework dependencies
+     - Strict Genealogical Hierarchical Nesting Engine
      - Features: Botanical SVG Canopy Generator, Organic Leaf Bough Layout,
+       Strict Hierarchical Nesting (Parent-Child Tree Navigation),
        Live Member Injection, Web Storage API (localStorage), Admin Passcode Auth
      ========================================================================== -->
 <script>
     /* [TECH: ES6 Data Structures] Master Genealogical Node Registry */
+    let currentModalPersonId = null;
+
     let DESCENDANTS_DATA = {
       // BRANCH 1
       'nasir-din': {
+        id: 'nasir-din',
         name: 'Nasir Din',
         lifespan: '1921 — Oct 2005',
         branch: 'Branch 1: Hussain Bibi',
         spouse: 'Married to Baji Riaz',
         notes: 'Respected patriarchal elder of Branch 1. Resided between Kasur and Lahore.',
         children: [
-          { name: 'Lalo', lifespan: 'Passed Aug 17, 2022', grandchildren: [] },
-          { name: 'Tony', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Mazhar', lifespan: 'Documented Line', grandchildren: [] }
+          { id: 'lalo', name: 'Lalo', lifespan: 'Passed Aug 17, 2022', grandchildren: [] },
+          { id: 'tony', name: 'Tony', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'mazhar', name: 'Mazhar', lifespan: 'Documented Line', grandchildren: [] }
         ]
       },
       'abdul-rehman': {
+        id: 'abdul-rehman',
         name: 'Abdul Rehman [R-1]',
         lifespan: '1930 — Oct 27, 2012',
         branch: 'Branch 1: Hussain Bibi',
         spouse: 'Direct Lineage Pillar',
         notes: 'Renowned elder of the Kasur-Lahore heritage lineage.',
         children: [
-          { name: 'Uzma (Gola)', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Amir', lifespan: 'Passed Mar 21, 2026', grandchildren: [] },
-          { name: 'Azhar', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Lubna', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Adil (Teddy)', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Aisha', lifespan: 'Documented Line', grandchildren: [] }
+          { id: 'uzma', name: 'Uzma (Gola)', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'amir', name: 'Amir', lifespan: 'Passed Mar 21, 2026', grandchildren: [] },
+          { id: 'azhar', name: 'Azhar', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'lubna', name: 'Lubna', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'adil-teddy', name: 'Adil (Teddy)', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'aisha', name: 'Aisha', lifespan: 'Documented Line', grandchildren: [] }
         ]
       },
       'zarina': {
+        id: 'zarina',
         name: 'Zarina',
         lifespan: 'Dec 29, 1933 — Nov 6, 2006',
         branch: 'Branch 1: Hussain Bibi',
@@ -1270,34 +1169,38 @@
         notes: 'Revered maternal figure who preserved foundational family folklore.',
         children: [
           {
+            id: 'jamal-rana',
             name: 'Jamal Rana',
             lifespan: 'Born Aug 8, 1959',
             grandchildren: [
-              { name: 'Anam Rana', lifespan: 'b. Dec 4, 1998' },
-              { name: 'Ali Rana', lifespan: 'b. Dec 23, 2002' },
-              { name: 'Ayra Rana', lifespan: 'b. Dec 23, 2002' }
+              { id: 'anam-rana', name: 'Anam Rana', lifespan: 'b. Dec 4, 1998' },
+              { id: 'ali-rana', name: 'Ali Rana', lifespan: 'b. Dec 23, 2002' },
+              { id: 'ayra-rana', name: 'Ayra Rana', lifespan: 'b. Dec 23, 2002' }
             ]
           },
           {
+            id: 'samina-rana',
             name: 'Samina Rana',
             lifespan: 'Documented Daughter Line',
             grandchildren: [
-              { name: 'Shan Rana', lifespan: 'Son of Samina' }
+              { id: 'shan-rana', name: 'Shan Rana', lifespan: 'Son of Samina' }
             ]
           }
         ]
       },
       'abdul-qadeer': {
+        id: 'abdul-qadeer',
         name: 'Abdul Qadeer',
         lifespan: 'Nov 6, 1935 — Present',
         branch: 'Branch 1: Hussain Bibi',
         spouse: 'Married to Aunti Maqsooda (1940 — 2026)',
         notes: 'Senior lineage elder preserving the Shajara rolls.',
         children: [
-          { name: 'Goher Qadeer', lifespan: 'Born Sept 10, 1977', grandchildren: [] }
+          { id: 'goher-qadeer', name: 'Goher Qadeer', lifespan: 'Born Sept 10, 1977', grandchildren: [] }
         ]
       },
       'abdul-qayum-b1': {
+        id: 'abdul-qayum-b1',
         name: 'Abdul Qayum',
         lifespan: 'Distinct Individual Entry',
         branch: 'Branch 1: Hussain Bibi',
@@ -1306,6 +1209,7 @@
         children: []
       },
       'hafiz-b1': {
+        id: 'hafiz-b1',
         name: 'Hafiz',
         lifespan: 'Distinct Individual Record',
         branch: 'Branch 1: Hussain Bibi',
@@ -1314,6 +1218,7 @@
         children: []
       },
       'shamshad': {
+        id: 'shamshad',
         name: 'Shamshad',
         lifespan: 'Jan 6, 1942 — Present',
         branch: 'Branch 1: Hussain Bibi',
@@ -1324,21 +1229,23 @@
 
       // BRANCH 2
       'razia-begum': {
+        id: 'razia-begum',
         name: 'Razia Begum (Gia)',
         lifespan: 'Passed Apr 12, 2024',
         branch: 'Branch 2: Hassan Bibi',
         spouse: 'Married to Khair-Din',
         notes: 'Key matriarch of Branch 2 blessed with six distinct children.',
         children: [
-          { name: 'Nasir-Din', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Gogi', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Hafiz', lifespan: 'Died June 13, 2019', grandchildren: [] },
-          { name: 'Tariq', lifespan: 'Documented Line', grandchildren: [] },
-          { name: 'Arif', lifespan: 'Died June 19, 2019', grandchildren: [] },
-          { name: 'Rehana', lifespan: 'Documented Line', grandchildren: [] }
+          { id: 'nasir-din-b2', name: 'Nasir-Din', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'gogi', name: 'Gogi', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'hafiz-b2', name: 'Hafiz', lifespan: 'Died June 13, 2019', grandchildren: [] },
+          { id: 'tariq', name: 'Tariq', lifespan: 'Documented Line', grandchildren: [] },
+          { id: 'arif', name: 'Arif', lifespan: 'Died June 19, 2019', grandchildren: [] },
+          { id: 'rehana', name: 'Rehana', lifespan: 'Documented Line', grandchildren: [] }
         ]
       },
       'apa-anwar': {
+        id: 'apa-anwar',
         name: 'Apa Anwar',
         lifespan: 'Passed circa 2019',
         branch: 'Branch 2: Hassan Bibi',
@@ -1347,17 +1254,19 @@
         children: []
       },
       'shaukat': {
+        id: 'shaukat',
         name: 'Shaukat',
         lifespan: 'Passed Nov 21, 2022',
         branch: 'Branch 2: Hassan Bibi',
         spouse: 'Contributed Children Branch',
         notes: 'Descendants actively contributing to the family archive.',
         children: [
-          { name: 'Documented Child 1', lifespan: 'Active Branch', grandchildren: [] },
-          { name: 'Documented Child 2', lifespan: 'Active Branch', grandchildren: [] }
+          { id: 'shaukat-c1', name: 'Documented Child 1', lifespan: 'Active Branch', grandchildren: [] },
+          { id: 'shaukat-c2', name: 'Documented Child 2', lifespan: 'Active Branch', grandchildren: [] }
         ]
       },
       'phima-naseem': {
+        id: 'phima-naseem',
         name: 'Phima (Naseem)',
         lifespan: 'Passed Feb 12, 2016',
         branch: 'Branch 2: Hassan Bibi',
@@ -1366,6 +1275,7 @@
         children: []
       },
       'bia-baqi': {
+        id: 'bia-baqi',
         name: 'Bia Baqi',
         lifespan: '1942 — 1982',
         branch: 'Branch 2: Hassan Bibi',
@@ -1374,6 +1284,7 @@
         children: []
       },
       'hamida': {
+        id: 'hamida',
         name: 'Hamida',
         lifespan: '1941 — Mar 2009',
         branch: 'Branch 2: Hassan Bibi',
@@ -1382,121 +1293,162 @@
         children: []
       },
 
-      // BRANCH 3
+      // BRANCH 3: SARDAR BEGUM (EXACT 7 Direct Children: Aslam, Akram, Saleem, Jahanghir, Munir, Parveen, Naseem)
       'aslam': {
+        id: 'aslam',
         name: 'Aslam',
         lifespan: 'Jan 9, 1938 — Aug 29, 2024',
         branch: 'Branch 3: Sardar Begum',
-        spouse: 'Senior Pillar of Sardar Begum & Ismael Line',
-        notes: 'Headed an extensive generational lineage spanning Pakistan and abroad.',
+        spouse: 'Direct Son of Sardar Begum & Ismael',
+        notes: 'Headed an extensive generational lineage. Father of Imran, Shahzia, Rizwan, and Fauzia.',
         children: [
-          { name: 'Imran', lifespan: 'Born Jan 23, 1968', grandchildren: [] },
-          { name: 'Shahzia', lifespan: 'Born Apr 6, 1969', grandchildren: [] },
+          { id: 'imran-aslam', name: 'Imran', lifespan: 'Born Jan 23, 1968', grandchildren: [] },
+          { id: 'shahzia-aslam', name: 'Shahzia', lifespan: 'Born Apr 6, 1969', grandchildren: [] },
           {
-            name: 'Rizwan',
+            id: 'rizwan-aslam',
+            name: 'Rizwan Aslam',
             lifespan: 'Born Nov 13, 1970',
             grandchildren: [
-              { name: 'Rizwan Child 1', lifespan: 'Next Gen' },
-              { name: 'Rizwan Child 2', lifespan: 'Next Gen' }
+              { id: 'shahir-ali', name: 'Shahir Ali', lifespan: 'Son of Rizwan • b. 2003' },
+              { id: 'ayaan-rizwan', name: 'Ayaan Rizwan', lifespan: 'Son of Rizwan • b. 2007' },
+              { id: 'zoya-rizwan', name: 'Zoya Rizwan', lifespan: 'Daughter of Rizwan • b. 2011' }
             ]
           },
           {
+            id: 'fauzia-aslam',
             name: 'Fauzia',
             lifespan: 'Born Jan 3, 1973',
             grandchildren: [
-              { name: 'Ambereen', lifespan: 'b. Nov 28, 2000' },
-              { name: 'Hamzah', lifespan: 'b. Mar 11, 2006' },
-              { name: 'Alina', lifespan: 'b. Dec 5, 2009' },
-              { name: 'Farhan', lifespan: 'b. Oct 9, 2015' }
+              { id: 'ambereen', name: 'Ambereen', lifespan: 'b. Nov 28, 2000' },
+              { id: 'hamzah', name: 'Hamzah', lifespan: 'b. Mar 11, 2006' },
+              { id: 'alina', name: 'Alina', lifespan: 'b. Dec 5, 2009' },
+              { id: 'farhan', name: 'Farhan', lifespan: 'b. Oct 9, 2015' }
             ]
           }
         ]
       },
       'akram': {
+        id: 'akram',
         name: 'Akram',
         lifespan: '1944 — 2014',
         branch: 'Branch 3: Sardar Begum',
         spouse: 'Beloved Son of Sardar Begum',
         notes: 'Father of five documented heirs.',
         children: [
-          { name: 'Shumaila', lifespan: 'Documented Daughter', grandchildren: [] },
-          { name: 'Kashif', lifespan: 'Documented Son', grandchildren: [] },
-          { name: 'Nadia', lifespan: 'Documented Daughter', grandchildren: [] },
-          { name: 'Asif', lifespan: 'Documented Son', grandchildren: [] },
-          { name: 'Hira', lifespan: 'Documented Daughter', grandchildren: [] }
+          { id: 'shumaila', name: 'Shumaila', lifespan: 'Documented Daughter', grandchildren: [] },
+          { id: 'kashif', name: 'Kashif', lifespan: 'Documented Son', grandchildren: [] },
+          { id: 'nadia', name: 'Nadia', lifespan: 'Documented Daughter', grandchildren: [] },
+          { id: 'asif', name: 'Asif', lifespan: 'Documented Son', grandchildren: [] },
+          { id: 'hira', name: 'Hira', lifespan: 'Documented Daughter', grandchildren: [] }
         ]
       },
+      'saleem': {
+        id: 'saleem',
+        name: 'Saleem',
+        lifespan: 'Distinct Individual Record',
+        branch: 'Branch 3: Sardar Begum',
+        spouse: 'Direct Son of Sardar Begum',
+        notes: 'Verified independent record under Sardar Begum.',
+        children: []
+      },
       'jahanghir': {
+        id: 'jahanghir',
         name: 'Jahanghir',
         lifespan: 'Passed Mar 31, 2019',
         branch: 'Branch 3: Sardar Begum',
         spouse: 'Lineage Custodian',
         notes: 'Father of four children and grandfather of Inayah.',
         children: [
-          { name: 'Adnan', lifespan: 'Passed Apr 12, 1999', grandchildren: [] },
+          { id: 'adnan', name: 'Adnan', lifespan: 'Passed Apr 12, 1999', grandchildren: [] },
           {
+            id: 'irfan',
             name: 'Irfan',
             lifespan: 'Born Dec 1, 1977',
             grandchildren: [
-              { name: 'Inayah', lifespan: 'b. Dec 18, 2012' }
+              { id: 'inayah', name: 'Inayah', lifespan: 'b. Dec 18, 2012' }
             ]
           },
-          { name: 'Adil (Bobby)', lifespan: 'Documented Son', grandchildren: [] },
-          { name: 'Maryam', lifespan: 'Documented Daughter', grandchildren: [] }
+          { id: 'adil-bobby', name: 'Adil (Bobby)', lifespan: 'Documented Son', grandchildren: [] },
+          { id: 'maryam', name: 'Maryam', lifespan: 'Documented Daughter', grandchildren: [] }
         ]
       },
       'munir': {
+        id: 'munir',
         name: 'Munir',
         lifespan: 'Passed Jan 4, 2023',
         branch: 'Branch 3: Sardar Begum',
-        spouse: 'Honored Elder',
+        spouse: 'Honored Son of Sardar Begum',
         notes: 'Father of Rabia, Afraz, and Suleyman Ayaz (b. March 13, 1991).',
         children: [
-          { name: 'Rabia', lifespan: 'Documented Daughter', grandchildren: [] },
+          { id: 'rabia', name: 'Rabia', lifespan: 'Documented Daughter', grandchildren: [] },
           {
+            id: 'afraz',
             name: 'Afraz',
             lifespan: 'Born Aug 25, 1984',
             grandchildren: [
-              { name: 'Sufyan', lifespan: 'b. 2013' },
-              { name: 'Aqsa', lifespan: 'Documented' }
+              { id: 'sufyan', name: 'Sufyan', lifespan: 'b. 2013' },
+              { id: 'aqsa', name: 'Aqsa', lifespan: 'Documented' }
             ]
           },
-          { name: 'Suleyman Ayaz', lifespan: 'Born March 13, 1991', grandchildren: [] }
+          { id: 'suleyman-ayaz', name: 'Suleyman Ayaz', lifespan: 'Born March 13, 1991', grandchildren: [] }
         ]
       },
+      'parveen': {
+        id: 'parveen',
+        name: 'Parveen',
+        lifespan: 'Passed Dec 6, 2025',
+        branch: 'Branch 3: Sardar Begum',
+        spouse: 'Direct Daughter of Sardar Begum',
+        notes: 'Cherished daughter in the Sardar Begum household.',
+        children: []
+      },
       'naseem-b3': {
+        id: 'naseem-b3',
         name: 'Naseem',
         lifespan: 'Passed Feb 18, 2024',
         branch: 'Branch 3: Sardar Begum',
         spouse: 'Parent of Five Descendants',
         notes: 'Branch matriarch with an active succeeding generation.',
         children: [
-          { name: 'Saima', lifespan: 'Documented Daughter', grandchildren: [] },
-          { name: 'Jonny Babar', lifespan: 'Documented Son', grandchildren: [] },
-          { name: 'Khurram', lifespan: 'Documented Son', grandchildren: [] },
-          { name: 'Arshia', lifespan: 'Documented Daughter', grandchildren: [] },
-          { name: 'Fifth Child', lifespan: 'Documented Line', grandchildren: [] }
+          { id: 'saima', name: 'Saima', lifespan: 'Documented Daughter', grandchildren: [] },
+          { id: 'jonny-babar', name: 'Jonny Babar', lifespan: 'Documented Son', grandchildren: [] },
+          { id: 'khurram', name: 'Khurram', lifespan: 'Documented Son', grandchildren: [] },
+          { id: 'arshia', name: 'Arshia', lifespan: 'Documented Daughter', grandchildren: [] },
+          { id: 'fifth-child', name: 'Fifth Child', lifespan: 'Documented Line', grandchildren: [] }
         ]
       },
-      'saleem': {
-        name: 'Saleem',
-        lifespan: 'Distinct Individual Record',
+
+      // Sub-node for Rizwan Aslam: Child of Aslam, grandchild of Sardar Begum
+      'rizwan-aslam': {
+        id: 'rizwan-aslam',
+        name: 'Rizwan Aslam',
+        lifespan: 'Born Nov 13, 1970',
         branch: 'Branch 3: Sardar Begum',
-        spouse: 'Distinct individual separate from Parveen',
-        notes: 'Verified independent record under Sardar Begum.',
-        children: []
+        spouse: 'Son of Aslam & Grandson of Sardar Begum',
+        notes: 'Living lineage pillar. Resides between Lahore and abroad.',
+        parentRef: 'aslam',
+        children: [
+          { id: 'shahir-ali', name: 'Shahir Ali', lifespan: 'Born 2003 • Lahore', grandchildren: [] },
+          { id: 'ayaan-rizwan', name: 'Ayaan Rizwan', lifespan: 'Born 2007', grandchildren: [] },
+          { id: 'zoya-rizwan', name: 'Zoya Rizwan', lifespan: 'Born 2011', grandchildren: [] }
+        ]
       },
-      'parveen': {
-        name: 'Parveen',
-        lifespan: 'Passed Dec 6, 2025',
+
+      // Sub-node for Shahir Ali: Child of Rizwan Aslam, great-grandchild of Sardar Begum
+      'shahir-ali': {
+        id: 'shahir-ali',
+        name: 'Shahir Ali',
+        lifespan: 'Born 2003 • Lahore',
         branch: 'Branch 3: Sardar Begum',
-        spouse: 'Distinct individual member',
-        notes: 'Cherished member of the Sardar Begum household.',
+        spouse: 'Son of Rizwan Aslam • Great-Grandson of Sardar Begum',
+        notes: '4th-generation descendant preserving family heritage archive.',
+        parentRef: 'rizwan-aslam',
         children: []
       },
 
       // BRANCH 4
       'riaz-b4': {
+        id: 'riaz-b4',
         name: 'Riaz',
         lifespan: 'Distinct Individual Line',
         branch: 'Branch 4: Ghulam Fatima',
@@ -1505,6 +1457,7 @@
         children: []
       },
       'abdul-qayum-b4': {
+        id: 'abdul-qayum-b4',
         name: 'Abdul Qayum',
         lifespan: 'Distinct Individual',
         branch: 'Branch 4: Ghulam Fatima',
@@ -1513,6 +1466,7 @@
         children: []
       },
       'musarat': {
+        id: 'musarat',
         name: 'Musarat',
         lifespan: 'Passed Oct 17, 2021',
         branch: 'Branch 4: Ghulam Fatima',
@@ -1521,6 +1475,7 @@
         children: []
       },
       'riffat': {
+        id: 'riffat',
         name: 'Riffat',
         lifespan: 'Distinct Individual',
         branch: 'Branch 4: Ghulam Fatima',
@@ -1529,6 +1484,7 @@
         children: []
       },
       'ejaz': {
+        id: 'ejaz',
         name: 'Ejaz',
         lifespan: 'Distinct Individual',
         branch: 'Branch 4: Ghulam Fatima',
@@ -1537,6 +1493,7 @@
         children: []
       },
       'abdul-hayee': {
+        id: 'abdul-hayee',
         name: 'Abdul Hayee',
         lifespan: 'Distinct Individual',
         branch: 'Branch 4: Ghulam Fatima',
@@ -1547,6 +1504,7 @@
 
       // BRANCH 5
       'zamurd-hafiz': {
+        id: 'zamurd-hafiz',
         name: 'Zamurd (Hafiz)',
         lifespan: '1947 — Apr 9, 2025',
         branch: 'Branch 5: Mumtaz Begum',
@@ -1555,16 +1513,18 @@
         children: []
       },
       'hafeez-b5': {
+        id: 'hafeez-b5',
         name: 'Hafeez',
         lifespan: 'Passed Apr 15, 2008',
         branch: 'Branch 5: Mumtaz Begum',
         spouse: 'Beloved Son',
         notes: 'Father of Hassan Hafeez.',
         children: [
-          { name: 'Hassan Hafeez', lifespan: 'Born Aug 23, 1996', grandchildren: [] }
+          { id: 'hassan-hafeez', name: 'Hassan Hafeez', lifespan: 'Born Aug 23, 1996', grandchildren: [] }
         ]
       },
       'dilawar-hussain': {
+        id: 'dilawar-hussain',
         name: 'Dilawar Hussain',
         lifespan: 'Passed Jun 6, 2014',
         branch: 'Branch 5: Mumtaz Begum',
@@ -1573,6 +1533,7 @@
         children: []
       },
       'jamshaid': {
+        id: 'jamshaid',
         name: 'Jamshaid',
         lifespan: 'Active Living Generation',
         branch: 'Branch 5: Mumtaz Begum',
@@ -1581,6 +1542,7 @@
         children: []
       },
       'tahir-hussain': {
+        id: 'tahir-hussain',
         name: 'Tahir Hussain',
         lifespan: 'Passed Nov 8, 2011',
         branch: 'Branch 5: Mumtaz Begum',
@@ -1589,6 +1551,7 @@
         children: []
       },
       'neelam': {
+        id: 'neelam',
         name: 'Neelam',
         lifespan: '1956 — Present',
         branch: 'Branch 5: Mumtaz Begum',
@@ -1599,6 +1562,7 @@
 
       // BRANCH 6
       'munawar': {
+        id: 'munawar',
         name: 'Munawar',
         lifespan: 'Son (1st Alliance)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1607,6 +1571,7 @@
         children: []
       },
       'jamila': {
+        id: 'jamila',
         name: 'Jamila',
         lifespan: 'Daughter (1st Alliance)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1615,6 +1580,7 @@
         children: []
       },
       'bushra': {
+        id: 'bushra',
         name: 'Bushra',
         lifespan: 'Daughter (1st Alliance)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1623,6 +1589,7 @@
         children: []
       },
       'yasmin': {
+        id: 'yasmin',
         name: 'Yasmin',
         lifespan: 'Daughter (1st Alliance)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1631,6 +1598,7 @@
         children: []
       },
       'rubina': {
+        id: 'rubina',
         name: 'Rubina',
         lifespan: 'Passed Oct 26, 2023',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1639,6 +1607,7 @@
         children: []
       },
       'saeeda': {
+        id: 'saeeda',
         name: 'Saeeda',
         lifespan: 'Daughter (2nd Wife: Khursheed)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1647,6 +1616,7 @@
         children: []
       },
       'sajda': {
+        id: 'sajda',
         name: 'Sajda',
         lifespan: 'Daughter (2nd Wife: Khursheed)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1655,6 +1625,7 @@
         children: []
       },
       'zulfiqar': {
+        id: 'zulfiqar',
         name: 'Zulfiqar',
         lifespan: 'Son (2nd Wife: Khursheed)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1663,6 +1634,7 @@
         children: []
       },
       'falaq-sher': {
+        id: 'falaq-sher',
         name: 'Falaq Sher',
         lifespan: 'Son (2nd Wife: Khursheed)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1671,6 +1643,7 @@
         children: []
       },
       'abid-ali': {
+        id: 'abid-ali',
         name: 'Abid Ali',
         lifespan: 'Son (2nd Wife: Khursheed)',
         branch: 'Branch 6: Ghulam Hussain',
@@ -1682,18 +1655,170 @@
 
     let isCanopyZoomed = false;
 
+    // Helper: Normalize name/id for robust matching
+    function normalizeKey(str) {
+      if (!str) return '';
+      return str.trim().toLowerCase().replace(/[^a-z0-9]/g, '');
+    }
+
+    // Helper: Find person node anywhere in registry or within children/grandchildren
+    function findPersonInRegistry(identifier) {
+      if (!identifier) return null;
+      const target = normalizeKey(identifier);
+
+      // Direct ID check
+      if (DESCENDANTS_DATA[identifier]) return DESCENDANTS_DATA[identifier];
+
+      // Exact or normalized key check in DESCENDANTS_DATA
+      for (const k of Object.keys(DESCENDANTS_DATA)) {
+        const item = DESCENDANTS_DATA[k];
+        if (normalizeKey(k) === target || normalizeKey(item.name) === target) {
+          return item;
+        }
+      }
+
+      // Check direct children arrays
+      for (const k of Object.keys(DESCENDANTS_DATA)) {
+        const parent = DESCENDANTS_DATA[k];
+        if (parent.children && parent.children.length > 0) {
+          for (const child of parent.children) {
+            if (normalizeKey(child.id) === target || normalizeKey(child.name) === target) {
+              return {
+                id: child.id || normalizeKey(child.name),
+                name: child.name,
+                lifespan: child.lifespan || 'Living Member',
+                branch: parent.branch,
+                spouse: `Child of ${parent.name}`,
+                notes: `Descendant line under ${parent.name}.`,
+                parentRef: parent.id || k,
+                children: child.grandchildren || []
+              };
+            }
+            // Check grandchildren
+            if (child.grandchildren && child.grandchildren.length > 0) {
+              for (const gc of child.grandchildren) {
+                if (normalizeKey(gc.id) === target || normalizeKey(gc.name) === target) {
+                  return {
+                    id: gc.id || normalizeKey(gc.name),
+                    name: gc.name,
+                    lifespan: gc.lifespan || 'Living Member',
+                    branch: parent.branch,
+                    spouse: `Child of ${child.name} • Grandchild of ${parent.name}`,
+                    notes: `Descendant line under ${child.name}.`,
+                    parentRef: child.id || child.name,
+                    children: []
+                  };
+                }
+              }
+            }
+          }
+        }
+      }
+      return null;
+    }
+
+    // Dynamic Parent Dropdown Population based on selected branch
+    function populateParentDropdown(branchName, selectedParentName = '') {
+      const select = document.getElementById('contribParentSelect');
+      if (!select) return;
+      select.innerHTML = '';
+
+      const candidates = [];
+      const branchLower = branchName.toLowerCase();
+
+      // Collect all known lineage members under this branch
+      Object.keys(DESCENDANTS_DATA).forEach(k => {
+        const p = DESCENDANTS_DATA[k];
+        if (p.branch && p.branch.toLowerCase().includes(branchLower)) {
+          // Identify generational depth / role
+          let role = 'Column Ancestor';
+          if (p.parentRef) {
+            const parentObj = findPersonInRegistry(p.parentRef);
+            role = `Child of ${parentObj ? parentObj.name : p.parentRef}`;
+          }
+          candidates.push({ name: p.name, id: p.id, role: role });
+
+          if (p.children && p.children.length > 0) {
+            p.children.forEach(c => {
+              if (!candidates.some(cand => cand.name.toLowerCase() === c.name.toLowerCase())) {
+                candidates.push({ name: c.name, id: c.id, role: `Child of ${p.name}` });
+              }
+              if (c.grandchildren && c.grandchildren.length > 0) {
+                c.grandchildren.forEach(gc => {
+                  if (!candidates.some(cand => cand.name.toLowerCase() === gc.name.toLowerCase())) {
+                    candidates.push({ name: gc.name, id: gc.id, role: `Child of ${c.name}` });
+                  }
+                });
+              }
+            });
+          }
+        }
+      });
+
+      // Special priority ordering for Branch 3 to make nesting effortless
+      if (branchName.includes('Branch 3')) {
+        const priorityOrder = ['Aslam', 'Rizwan Aslam', 'Akram', 'Munir', 'Jahanghir', 'Saleem', 'Parveen', 'Naseem'];
+        candidates.sort((a, b) => {
+          const idxA = priorityOrder.indexOf(a.name);
+          const idxB = priorityOrder.indexOf(b.name);
+          if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+          if (idxA !== -1) return -1;
+          if (idxB !== -1) return 1;
+          return a.name.localeCompare(b.name);
+        });
+      }
+
+      candidates.forEach(cand => {
+        const opt = document.createElement('option');
+        opt.value = cand.name;
+        opt.innerText = `${cand.name} (${cand.role})`;
+        if (selectedParentName && normalizeKey(cand.name) === normalizeKey(selectedParentName)) {
+          opt.selected = true;
+        }
+        select.appendChild(opt);
+      });
+
+      // Default selection if none matched
+      if (!selectedParentName) {
+        if (branchName.includes('Branch 3')) {
+          const matchAslam = Array.from(select.options).find(o => o.value === 'Aslam');
+          if (matchAslam) matchAslam.selected = true;
+        }
+      }
+
+      syncParentInput(select.value);
+    }
+
+    function syncParentInput(val) {
+      const hiddenInput = document.getElementById('contribParent');
+      if (hiddenInput) hiddenInput.value = val;
+    }
+
     function openDescendantModal(personId) {
-      const person = DESCENDANTS_DATA[personId];
+      let person = findPersonInRegistry(personId);
       if (!person) return;
 
-      document.getElementById('modalPersonName').innerText = person.name;
-      document.getElementById('modalLifespanBadge').innerText = person.lifespan;
-      document.getElementById('modalBranchBadge').innerText = person.branch;
-      document.getElementById('modalSpouseDetails').innerText = person.spouse + (person.notes ? ' • ' + person.notes : '');
+      currentModalPersonId = person.id || personId;
 
-      // Set Trunk Details at bottom
+      document.getElementById('modalPersonName').innerText = person.name;
+      document.getElementById('modalLifespanBadge').innerText = person.lifespan || 'Archival Member';
+      document.getElementById('modalBranchBadge').innerText = person.branch || 'Heritage Roll';
+      document.getElementById('modalSpouseDetails').innerText = (person.spouse ? person.spouse + ' • ' : '') + (person.notes || '');
+
+      const parentCrumb = document.getElementById('modalParentBreadcrumb');
+      if (person.parentRef) {
+        const parentObj = findPersonInRegistry(person.parentRef);
+        parentCrumb.innerText = `Offspring of ${parentObj ? parentObj.name : person.parentRef}`;
+        parentCrumb.classList.remove('hidden');
+      } else {
+        parentCrumb.classList.add('hidden');
+      }
+
+      // Set Ancestral Trunk Details at bottom of visualization
       document.getElementById('trunkPersonName').innerText = person.name;
-      document.getElementById('trunkLifespan').innerText = person.lifespan + ' • ' + person.branch;
+      document.getElementById('trunkLifespan').innerText = `${person.lifespan || 'Living Member'} • ${person.branch || 'Family Shajara'}`;
+      document.getElementById('trunkBadgeTag').innerText = person.parentRef ? 'Generational Bough' : 'Root P1';
+      document.getElementById('trunkRoleLabel').innerText = person.parentRef ? 'Generational Bough Trunk' : 'Ancestral Pillar Trunk';
 
       const children = person.children || [];
       document.getElementById('modalCanopyCountBadge').innerText = `${children.length} Canopy Bough${children.length === 1 ? '' : 's'}`;
@@ -1709,7 +1834,7 @@
             </div>
             <h5 class="font-headline-sm text-base text-primary font-bold">${person.name}</h5>
             <p class="text-xs text-on-surface-variant mt-1">
-              Direct individual lineage node on record. No subsequent child boughs have been cataloged in this folio yet.
+              Direct lineage node on record. No subsequent child boughs have been cataloged in this folio yet.
             </p>
             <div class="mt-4">
               <button onclick="closeDescendantModal(); openContributeModalWithParent('${person.name}', '${person.branch}')" type="button" class="px-3.5 py-1.5 bg-primary text-on-primary text-xs font-semibold rounded-xl shadow-xs hover:bg-primary-container transition-all flex items-center gap-1.5 mx-auto">
@@ -1727,7 +1852,6 @@
           </svg>
         `;
       } else {
-        const colCount = Math.min(Math.max(children.length, 1), 4);
         let gridClass = 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-4';
         if (children.length === 1) gridClass = 'grid-cols-1 max-w-sm mx-auto';
         else if (children.length === 2) gridClass = 'grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto';
@@ -1737,15 +1861,17 @@
 
         children.forEach((child, index) => {
           const grandCount = (child.grandchildren && child.grandchildren.length) || 0;
+          const childKey = child.id || (child.name.toLowerCase().replace(/\s+/g, '-'));
+          
           boughsHtml += `
-            <div class="leaf-bough-card bg-gradient-to-b from-[#f2f7f3] to-surface-container-lowest p-3.5 border-2 border-[#80a690]/60 shadow-sm flex flex-col justify-between">
+            <div class="leaf-bough-card bg-gradient-to-b from-[#f2f7f3] to-surface-container-lowest p-3.5 border-2 border-[#80a690]/60 shadow-sm flex flex-col justify-between cursor-pointer hover:border-secondary" onclick="openDescendantModal('${childKey}')" title="Click to view botanical canopy of ${child.name}">
               
               <!-- Grandchild Foliage Leaves -->
               <div class="mb-3">
                 ${grandCount > 0 ? `
                   <div class="flex items-center gap-1 text-[10px] font-bold text-primary uppercase tracking-wider mb-1.5">
                     <span class="material-symbols-outlined text-[13px] text-secondary">park</span>
-                    <span>Grandchild Foliage (${grandCount})</span>
+                    <span>Next Generation Foliage (${grandCount})</span>
                   </div>
                   <div class="space-y-1.5 pl-2 border-l-2 border-dashed border-[#80a690]">
                     ${child.grandchildren.map(gc => `
@@ -1754,7 +1880,7 @@
                           <span class="w-1.5 h-1.5 rounded-full bg-secondary shrink-0"></span>
                           <span class="font-bold truncate">${gc.name}</span>
                         </div>
-                        <span class="text-[10px] text-on-surface-variant font-medium shrink-0 ml-1">${gc.lifespan}</span>
+                        <span class="text-[10px] text-on-surface-variant font-medium shrink-0 ml-1">${gc.lifespan || ''}</span>
                       </div>
                     `).join('')}
                   </div>
@@ -1766,24 +1892,24 @@
                 `}
               </div>
 
-              <!-- Child Bough Card (Generation 2) -->
+              <!-- Child Bough Card -->
               <div class="pt-2 border-t border-[#80a690]/40">
                 <div class="flex items-center justify-between">
                   <div class="flex items-center gap-2 min-w-0">
                     <span class="w-6 h-6 rounded-full bg-primary text-primary-fixed-dim font-bold text-xs flex items-center justify-center shrink-0">
                       ${index + 1}
                     </span>
-                    <h5 class="font-title-lg text-sm font-bold text-primary truncate">${child.name}</h5>
+                    <h5 class="font-title-lg text-sm font-bold text-primary truncate hover:text-secondary">${child.name}</h5>
                   </div>
                   <span class="material-symbols-outlined text-[#2d5a27] text-[18px]">nature</span>
                 </div>
                 <div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
-                  <span class="font-medium">${child.lifespan}</span>
+                  <span class="font-medium">${child.lifespan || 'Living'}</span>
                   ${child.grandchildren && child.grandchildren.length > 0 ? `
                     <span class="px-1.5 py-0.2 bg-secondary-fixed text-on-secondary-fixed rounded text-[9px] font-bold">
-                      ${child.grandchildren.length} Leaves
+                      ${child.grandchildren.length} Leaves →
                     </span>
-                  ` : ''}
+                  ` : `<span class="text-[10px] text-secondary font-semibold">Expand Canopy →</span>`}
                 </div>
               </div>
 
@@ -1794,7 +1920,7 @@
         boughsHtml += `</div>`;
         canopyWrapper.innerHTML = boughsHtml;
 
-        // Draw Botanical SVG Limbs
+        // Draw Botanical SVG Limbs connecting trunk to boughs
         let svgBranches = `
           <svg class="w-full h-full text-[#2d5a27] stroke-current fill-none pointer-events-none" preserveaspectratio="none" viewbox="0 0 1000 80">
             <path d="M 500 80 L 500 45" stroke="#634832" stroke-width="6" stroke-linecap="round"></path>
@@ -1852,16 +1978,38 @@
     function closeDescendantModal() {
       document.getElementById('genealogyModal').classList.add('hidden');
       document.body.style.overflow = '';
+      currentModalPersonId = null;
+    }
+
+    function openContributeModalForCurrentPerson() {
+      if (currentModalPersonId) {
+        const p = findPersonInRegistry(currentModalPersonId);
+        if (p) {
+          openContributeModalWithParent(p.name, p.branch);
+        } else {
+          openContributeModal();
+        }
+      } else {
+        openContributeModal();
+      }
+      closeDescendantModal();
     }
 
     function openContributeModalWithParent(parentName, branchName) {
       openContributeModal();
-      if (parentName) document.getElementById('contribParent').value = parentName;
-      if (branchName) document.getElementById('contribBranch').value = branchName;
+      if (branchName) {
+        const branchSelect = document.getElementById('contribBranch');
+        branchSelect.value = branchName;
+        populateParentDropdown(branchName, parentName);
+      } else {
+        populateParentDropdown(document.getElementById('contribBranch').value, parentName);
+      }
     }
 
     function openContributeModal() {
       document.getElementById('contribSuccessMsg').classList.add('hidden');
+      const curBranch = document.getElementById('contribBranch').value;
+      populateParentDropdown(curBranch);
       document.getElementById('contributeModal').classList.remove('hidden');
       document.body.style.overflow = 'hidden';
     }
@@ -1871,16 +2019,30 @@
       document.body.style.overflow = '';
     }
 
+    // Submit and strict hierarchy insertion logic
     function submitContributeRecord(e) {
       e.preventDefault();
       const name = document.getElementById('contribName').value.trim();
       const branch = document.getElementById('contribBranch').value;
-      const parent = document.getElementById('contribParent').value.trim();
+      const parentInput = document.getElementById('contribParent').value.trim();
       const lifespan = document.getElementById('contribLifespan').value.trim();
       const location = document.getElementById('contribLocation').value.trim();
+      const spouseInput = document.getElementById('contribSpouse') ? document.getElementById('contribSpouse').value.trim() : '';
+      const childrenInput = document.getElementById('contribChildren') ? document.getElementById('contribChildren').value.trim() : '';
       const notes = document.getElementById('contribNotes').value.trim();
       const isInstantLive = document.getElementById('contribInstantLive').checked;
       const fileInput = document.getElementById('contribFile');
+
+      let parsedChildren = [];
+      if (childrenInput) {
+        parsedChildren = childrenInput.split(',').map(item => item.trim()).filter(Boolean).map(item => {
+          const match = item.match(/^(.*?)\s*\((.*?)\)$/);
+          if (match) {
+            return { name: match[1].trim(), lifespan: match[2].trim(), grandchildren: [] };
+          }
+          return { name: item, lifespan: 'Offspring Line', grandchildren: [] };
+        });
+      }
 
       const processSubmission = (photoData = null) => {
         const uniqueId = 'rel_' + Date.now();
@@ -1888,9 +2050,12 @@
           id: uniqueId,
           name,
           branch,
-          parent: parent || 'Family Root',
+          parent: parentInput,
           lifespan: lifespan || 'Living Lineage Member',
           location: location || 'Punjab Heritage',
+          spouse: spouseInput || '',
+          childrenRaw: childrenInput || '',
+          children: parsedChildren,
           notes: notes || 'Contributed family record',
           photoAttached: photoData ? true : false,
           dateSubmitted: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
@@ -1902,16 +2067,17 @@
         updatePendingBadge();
 
         if (isInstantLive) {
-          plantLiveRelativeIntoTree(record, true);
+          plantHierarchicalRelativeIntoTree(record, true);
         }
 
-        document.getElementById('contribSuccessMsg').classList.remove('hidden');
+        const successEl = document.getElementById('contribSuccessMsg');
+        if (successEl) successEl.classList.remove('hidden');
         document.getElementById('contributeForm').reset();
 
         setTimeout(() => {
           closeContributeModal();
-          showLiveAlertBanner(`🌿 Success! ${name} has been planted into ${branch}. Click their card to view their botanical tree.`);
-        }, 1200);
+          showLiveAlertBanner(`🌿 Success! ${name} nested under ancestor ${record.parent || branch}.`);
+        }, 1100);
       };
 
       if (fileInput && fileInput.files && fileInput.files[0]) {
@@ -1921,6 +2087,121 @@
         reader.readAsDataURL(fileInput.files[0]);
       } else {
         processSubmission(null);
+      }
+    }
+
+    // STRICT HIERARCHICAL TREE INSERTION ENGINE
+    // Rules:
+    // - If parent is chosen (e.g. Aslam, Rizwan Aslam, etc.), NEVER create a top-level column card!
+    // - Attaches under the parent's children/grandchildren bough and updates ancestor badge.
+    function plantHierarchicalRelativeIntoTree(record, isNewSprout = false) {
+      let spouseText = record.spouse ? `Married to ${record.spouse}` : '';
+      if (record.parent) {
+        spouseText = (spouseText ? spouseText + ' • ' : '') + `Offspring of ${record.parent}`;
+      }
+      if (record.location) {
+        spouseText = (spouseText ? spouseText + ' • ' : '') + record.location;
+      }
+
+      const nodeChildren = Array.isArray(record.children) && record.children.length > 0 
+        ? record.children 
+        : (record.childrenRaw ? record.childrenRaw.split(',').map(s => ({ name: s.trim(), lifespan: 'Documented Line', grandchildren: [] })) : []);
+
+      // Register new person in registry so clicking them displays their botanical tree
+      DESCENDANTS_DATA[record.id] = {
+        id: record.id,
+        name: record.name,
+        lifespan: record.lifespan,
+        branch: record.branch,
+        spouse: spouseText || 'Living Lineage Member',
+        notes: record.notes,
+        parentRef: record.parent,
+        children: nodeChildren
+      };
+
+      // Also register by clean slug
+      const slugKey = record.name.toLowerCase().replace(/\s+/g, '-');
+      if (!DESCENDANTS_DATA[slugKey]) {
+        DESCENDANTS_DATA[slugKey] = DESCENDANTS_DATA[record.id];
+      }
+
+      // Check if parent ancestor exists in registry
+      let matchedParent = null;
+      if (record.parent) {
+        matchedParent = findPersonInRegistry(record.parent);
+      }
+
+      if (matchedParent) {
+        // STRICT NESTING: Attach directly inside parent's children list
+        if (!matchedParent.children) matchedParent.children = [];
+        const exists = matchedParent.children.some(c => normalizeKey(c.name) === normalizeKey(record.name));
+        if (!exists) {
+          matchedParent.children.push({
+            id: record.id,
+            name: record.name,
+            lifespan: record.lifespan,
+            grandchildren: nodeChildren
+          });
+        }
+
+        // Check if parent has an ancestral column card or tag container to visually reflect the new sprout
+        const parentKey = matchedParent.id || matchedParent.name.toLowerCase().replace(/\s+/g, '-');
+        const parentTagContainer = document.getElementById(`pill-tags-${parentKey}`) || document.getElementById(`pill-tags-${matchedParent.id}`);
+        if (parentTagContainer) {
+          const tag = document.createElement('span');
+          tag.className = 'px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded font-semibold ring-1 ring-secondary';
+          tag.innerText = `+ ${record.name}`;
+          parentTagContainer.appendChild(tag);
+        } else if (matchedParent.parentRef) {
+          // If the parent is a 2nd generation (e.g. Rizwan Aslam whose parent is Aslam), update Aslam's card
+          const grandParent = findPersonInRegistry(matchedParent.parentRef);
+          if (grandParent) {
+            const gpKey = grandParent.id || grandParent.name.toLowerCase().replace(/\s+/g, '-');
+            const gpTagContainer = document.getElementById(`pill-tags-${gpKey}`);
+            if (gpTagContainer) {
+              const tag = document.createElement('span');
+              tag.className = 'px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded font-semibold ring-1 ring-secondary';
+              tag.innerText = `+ ${record.name} (${record.parent})`;
+              gpTagContainer.appendChild(tag);
+            }
+          }
+        }
+      } else {
+        // Only if NO parent ancestor exists and branch isn't Branch 3 (where only the 7 children exist)
+        if (!record.branch.includes('Branch 3')) {
+          const colNum = getColumnNumberFromBranch(record.branch);
+          const container = document.getElementById(`cards-branch-${colNum}`);
+
+          if (container) {
+            const cardBtn = document.createElement('button');
+            cardBtn.type = 'button';
+            cardBtn.onclick = () => openDescendantModal(record.id);
+            cardBtn.className = `descendant-node-pill w-full text-left bg-gradient-to-r from-secondary-container/20 to-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border-2 border-secondary/70 hover:border-secondary transition-all group relative block ${isNewSprout ? 'ring-2 ring-secondary pulse-leaf' : ''}`;
+            cardBtn.id = `pill-card-${record.id}`;
+
+            cardBtn.innerHTML = `
+              <div class="flex items-start justify-between">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">${record.name}</span>
+                  <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] font-bold rounded uppercase">🌿 NEW</span>
+                </div>
+                <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">park</span>
+              </div>
+              <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">${record.lifespan}</p>
+              <div class="mt-2 flex flex-wrap gap-1" id="pill-tags-${record.id}">
+                <span class="text-[11px] text-secondary font-semibold">View Botanical Tree →</span>
+              </div>
+            `;
+            container.insertBefore(cardBtn, container.firstChild);
+          }
+        }
+      }
+
+      if (isNewSprout) {
+        const liveList = JSON.parse(localStorage.getItem('shajrah_live_relatives') || '[]');
+        liveList.unshift(record);
+        localStorage.setItem('shajrah_live_relatives', JSON.stringify(liveList));
+        updateTotalLineageCounter();
       }
     }
 
@@ -1934,70 +2215,10 @@
       return 3;
     }
 
-    function plantLiveRelativeIntoTree(record, isNewSprout = false) {
-      DESCENDANTS_DATA[record.id] = {
-        name: record.name,
-        lifespan: record.lifespan,
-        branch: record.branch,
-        spouse: (record.parent ? `Offspring of ${record.parent}` : 'Direct Branch Member') + ` • ${record.location}`,
-        notes: record.notes,
-        children: []
-      };
-
-      if (record.parent) {
-        const pMatch = Object.keys(DESCENDANTS_DATA).find(k => 
-          DESCENDANTS_DATA[k].name.toLowerCase() === record.parent.toLowerCase()
-        );
-        if (pMatch && DESCENDANTS_DATA[pMatch]) {
-          if (!DESCENDANTS_DATA[pMatch].children) DESCENDANTS_DATA[pMatch].children = [];
-          DESCENDANTS_DATA[pMatch].children.push({
-            name: record.name,
-            lifespan: record.lifespan,
-            grandchildren: []
-          });
-        }
-      }
-
-      const colNum = getColumnNumberFromBranch(record.branch);
-      const container = document.getElementById(`cards-branch-${colNum}`);
-
-      if (container) {
-        const cardBtn = document.createElement('button');
-        cardBtn.type = 'button';
-        cardBtn.onclick = () => openDescendantModal(record.id);
-        cardBtn.className = `descendant-node-pill w-full text-left bg-gradient-to-r from-secondary-container/20 to-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border-2 border-secondary/70 hover:border-secondary transition-all group relative block ${isNewSprout ? 'ring-2 ring-secondary pulse-leaf' : ''}`;
-        cardBtn.id = `live-card-${record.id}`;
-
-        cardBtn.innerHTML = `
-          <div class="flex items-start justify-between">
-            <div class="flex items-center gap-1.5">
-              <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">${record.name}</span>
-              <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] font-bold rounded uppercase">🌿 NEW</span>
-            </div>
-            <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">park</span>
-          </div>
-          <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">${record.lifespan} • ${record.parent}</p>
-          <div class="mt-2 flex items-center justify-between">
-            <span class="text-[10px] text-secondary font-semibold">Live Planted Leaf</span>
-            <span class="text-[11px] text-secondary font-bold">View Tree →</span>
-          </div>
-        `;
-
-        container.insertBefore(cardBtn, container.firstChild);
-      }
-
-      if (isNewSprout) {
-        const liveList = JSON.parse(localStorage.getItem('shajrah_live_relatives') || '[]');
-        liveList.unshift(record);
-        localStorage.setItem('shajrah_live_relatives', JSON.stringify(liveList));
-        updateTotalLineageCounter();
-      }
-    }
-
     function loadPersistedLiveRelatives() {
       const liveList = JSON.parse(localStorage.getItem('shajrah_live_relatives') || '[]');
       liveList.forEach(rec => {
-        plantLiveRelativeIntoTree(rec, false);
+        plantHierarchicalRelativeIntoTree(rec, false);
       });
       updateTotalLineageCounter();
     }
@@ -2057,156 +2278,134 @@
       }
     }
 
-    document.addEventListener('DOMContentLoaded', () => {
-      const passInput = document.getElementById('adminPasscode');
-      if (passInput) {
-        passInput.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter') verifyAdminPasscode();
-        });
-      }
-      initContributions();
-      loadPersistedLiveRelatives();
-    });
-
     function showAdminDashboard() {
       document.getElementById('adminPasscodeView').classList.add('hidden');
       document.getElementById('adminDashboardView').classList.remove('hidden');
-      renderAdminList();
+      renderAdminContributionsList();
     }
 
-    function initContributions() {
-      let stored = JSON.parse(localStorage.getItem('shajara_contributions') || 'null');
-      if (!stored) {
-        stored = [
-          {
-            id: 'sample_1',
-            name: 'Waleed Afraz',
-            branch: 'Branch 3: Sardar Begum',
-            parent: 'Afraz (b. 1984)',
-            lifespan: 'Born March 10, 2018',
-            location: 'Lahore',
-            notes: 'Grandson of Munir; submitted by cousin Irfan with birth certificate copy.',
-            dateSubmitted: 'Apr 2, 2026'
-          },
-          {
-            id: 'sample_2',
-            name: 'Zoya Qadeer',
-            branch: 'Branch 1: Hussain Bibi',
-            parent: 'Goher Qadeer',
-            lifespan: 'Born Nov 12, 2015',
-            location: 'Walled Lahore',
-            notes: 'Great-granddaughter of Hussain Bibi; oral chronicle verified by Abdul Qadeer.',
-            dateSubmitted: 'Mar 28, 2026'
-          }
-        ];
-        localStorage.setItem('shajara_contributions', JSON.stringify(stored));
-      }
-      updatePendingBadge();
-    }
+    function renderAdminContributionsList() {
+      const listEl = document.getElementById('adminContributionsList');
+      const queue = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      const pendingCount = queue.length;
 
-    function updatePendingBadge() {
-      const items = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
-      const badgeCount = document.getElementById('pendingBadgeCount');
-      const badgeText = document.getElementById('pendingBadgeText');
-      
-      if (items.length > 0) {
-        badgeCount.innerText = items.length;
-        badgeCount.classList.remove('hidden');
-      } else {
-        badgeCount.classList.add('hidden');
-      }
-      if (badgeText) {
-        badgeText.innerText = `${items.length} Pending`;
-      }
-    }
-
-    function renderAdminList() {
-      const container = document.getElementById('adminContributionsList');
-      const items = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      document.getElementById('pendingBadgeText').innerText = `${pendingCount} Pending`;
       updatePendingBadge();
 
-      if (items.length === 0) {
-        container.innerHTML = `
-          <div class="p-6 text-center bg-surface-container-low rounded-xl border border-outline-variant/40">
-            <span class="material-symbols-outlined text-secondary text-[32px]">folder_off</span>
-            <p class="text-sm font-semibold text-primary mt-1">No pending lineage submissions</p>
-            <p class="text-xs text-on-surface-variant mt-0.5">All archival submissions are currently reviewed and reconciled.</p>
+      if (queue.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-8 text-on-surface-variant">
+            <span class="material-symbols-outlined text-[36px] text-secondary/60">inventory_2</span>
+            <p class="text-xs mt-2">All submitted lineage rolls verified. No pending records.</p>
           </div>
         `;
         return;
       }
 
-      container.innerHTML = items.map((item) => `
-        <div class="bg-surface-container-low p-3.5 rounded-xl border border-outline-variant/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3" id="item_${item.id}">
-          <div class="space-y-1">
+      listEl.innerHTML = queue.map((item, idx) => `
+        <div class="p-3 bg-surface-container-low rounded-xl border border-outline-variant/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+          <div>
             <div class="flex items-center gap-2">
-              <span class="font-title-lg text-sm text-primary font-bold">${item.name}</span>
-              <span class="px-2 py-0.5 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded-full">${item.branch}</span>
+              <span class="font-title-lg text-sm font-bold text-primary">${item.name}</span>
+              <span class="px-2 py-0.2 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded font-semibold">${item.branch}</span>
             </div>
-            <p class="text-xs text-on-surface-variant">
-              <strong>Parent:</strong> ${item.parent} • <strong>Lifespan:</strong> ${item.lifespan} • <strong>City:</strong> ${item.location}
-            </p>
-            <p class="text-xs text-on-surface-variant/80 italic font-medium">"${item.notes}"</p>
-            <div class="text-[10px] text-secondary font-semibold">Submitted on ${item.dateSubmitted}</div>
+            <p class="text-xs text-on-surface-variant mt-0.5">Parent: <strong>${item.parent || 'Branch Pillar'}</strong> • ${item.lifespan || 'Living'}</p>
+            ${item.notes ? `<p class="text-[11px] text-outline mt-0.5 italic">"${item.notes}"</p>` : ''}
           </div>
-          <div class="flex items-center gap-2 shrink-0">
-            <button onclick="approveContribution('${item.id}')" type="button" class="px-3 py-1.5 bg-primary text-on-primary hover:bg-primary-container text-xs font-semibold rounded-lg shadow-2xs flex items-center gap-1">
-              <span class="material-symbols-outlined text-[15px]">check_circle</span>
-              <span>Approve</span>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="approveAdminSubmission(${idx})" class="px-2.5 py-1 bg-primary text-on-primary text-xs font-semibold rounded-lg hover:bg-primary-container transition-all flex items-center gap-1">
+              <span class="material-symbols-outlined text-[14px]">check</span>
+              <span>Verify & Plant</span>
             </button>
-            <button onclick="rejectContribution('${item.id}')" type="button" class="px-2.5 py-1.5 bg-surface-container-high hover:bg-error-container hover:text-on-error-container text-on-surface text-xs font-semibold rounded-lg transition-colors" title="Decline / Archive">
-              <span class="material-symbols-outlined text-[15px]">delete</span>
+            <button onclick="rejectAdminSubmission(${idx})" class="px-2 py-1 bg-surface-container-high hover:bg-error-container text-error text-xs font-semibold rounded-lg transition-all">
+              Reject
             </button>
           </div>
         </div>
       `).join('');
     }
 
-    function approveContribution(id) {
-      let items = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
-      const item = items.find(x => x.id === id);
-      items = items.filter(x => x.id !== id);
-      localStorage.setItem('shajara_contributions', JSON.stringify(items));
-      renderAdminList();
-      alert(`Record for "${item ? item.name : 'Relative'}" has been approved and logged into the heritage register.`);
+    function approveAdminSubmission(index) {
+      const queue = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      const item = queue[index];
+      if (item) {
+        plantHierarchicalRelativeIntoTree(item, true);
+        queue.splice(index, 1);
+        localStorage.setItem('shajara_contributions', JSON.stringify(queue));
+        renderAdminContributionsList();
+        showLiveAlertBanner(`Verified & nested: ${item.name} attached to ${item.parent}.`);
+      }
     }
 
-    function rejectContribution(id) {
-      let items = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
-      items = items.filter(x => x.id !== id);
-      localStorage.setItem('shajara_contributions', JSON.stringify(items));
-      renderAdminList();
+    function rejectAdminSubmission(index) {
+      const queue = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      queue.splice(index, 1);
+      localStorage.setItem('shajara_contributions', JSON.stringify(queue));
+      renderAdminContributionsList();
+    }
+
+    function updatePendingBadge() {
+      const queue = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      const badge = document.getElementById('pendingBadgeCount');
+      if (badge) {
+        badge.innerText = queue.length;
+      }
     }
 
     function resetSampleContributions() {
-      localStorage.removeItem('shajara_contributions');
-      initContributions();
-      renderAdminList();
+      const sample = [
+        {
+          id: 'sample_shahir',
+          name: 'Shahir Ali',
+          branch: 'Branch 3: Sardar Begum',
+          parent: 'Rizwan Aslam',
+          lifespan: 'Born 2003 • Lahore',
+          location: 'Lahore, Pakistan',
+          spouse: '',
+          childrenRaw: '',
+          children: [],
+          notes: 'Great-grandson of Sardar Begum, son of Rizwan Aslam.',
+          dateSubmitted: 'Today'
+        },
+        {
+          id: 'sample_ayaan',
+          name: 'Ayaan Rizwan',
+          branch: 'Branch 3: Sardar Begum',
+          parent: 'Rizwan Aslam',
+          lifespan: 'Born 2007',
+          location: 'Lahore',
+          spouse: '',
+          childrenRaw: '',
+          children: [],
+          notes: 'Lineage member under Rizwan Aslam bough.',
+          dateSubmitted: 'Today'
+        }
+      ];
+      localStorage.setItem('shajara_contributions', JSON.stringify(sample));
+      renderAdminContributionsList();
     }
 
     function searchLineageTree(query) {
-      const cleanQuery = query.trim().toLowerCase();
+      const q = query.trim().toLowerCase();
       const clearBtn = document.getElementById('clearSearchBtn');
-
-      if (cleanQuery.length > 0) {
-        clearBtn.classList.remove('hidden');
-      } else {
-        clearBtn.classList.add('hidden');
+      if (clearBtn) {
+        if (q.length > 0) clearBtn.classList.remove('hidden');
+        else clearBtn.classList.add('hidden');
       }
 
-      const allCards = document.querySelectorAll('.descendant-node-pill');
-      allCards.forEach(card => {
-        const text = card.innerText.toLowerCase();
-        if (cleanQuery === '' || text.includes(cleanQuery)) {
-          card.style.display = '';
-          if (cleanQuery !== '') {
-            card.classList.add('ring-2', 'ring-secondary', 'bg-secondary-container/20');
-          } else {
-            card.classList.remove('ring-2', 'ring-secondary', 'bg-secondary-container/20');
-          }
+      const allPills = document.querySelectorAll('.descendant-node-pill');
+      allPills.forEach(pill => {
+        if (!q) {
+          pill.classList.remove('opacity-25', 'ring-2', 'ring-secondary');
+          return;
+        }
+        const text = pill.innerText.toLowerCase();
+        if (text.includes(q)) {
+          pill.classList.remove('opacity-25');
+          pill.classList.add('ring-2', 'ring-secondary');
         } else {
-          card.style.display = 'none';
-          card.classList.remove('ring-2', 'ring-secondary', 'bg-secondary-container/20');
+          pill.classList.add('opacity-25');
+          pill.classList.remove('ring-2', 'ring-secondary');
         }
       });
     }
@@ -2215,35 +2414,34 @@
       const input = document.getElementById('globalSearchInput');
       input.value = '';
       searchLineageTree('');
-      input.focus();
     }
 
     function triggerPrintPoster() {
       window.print();
     }
 
-    // Modal backdrop dismissal
-    ['genealogyModal', 'contributeModal', 'adminModal'].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) {
-        el.addEventListener('click', function(e) {
-          if (e.target === this) {
-            this.classList.add('hidden');
-            document.body.style.overflow = '';
+    // Initialize application state
+    document.addEventListener('DOMContentLoaded', () => {
+      // Seed initial sample queue if not present
+      if (!localStorage.getItem('shajara_contributions')) {
+        resetSampleContributions();
+      } else {
+        updatePendingBadge();
+      }
+
+      loadPersistedLiveRelatives();
+      populateParentDropdown('Branch 3: Sardar Begum', 'Aslam');
+
+      // Admin passcode enter key trigger
+      const passInput = document.getElementById('adminPasscode');
+      if (passInput) {
+        passInput.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            verifyAdminPasscode();
           }
         });
       }
     });
-
-    // Escape keyboard shortcut
-    document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') {
-        closeDescendantModal();
-        closeContributeModal();
-        closeAdminModal();
-      }
-    });
 </script>
-
-
 </body></html>
