@@ -950,7 +950,16 @@
 <input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text">
 </div>
 </div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
+<label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Spouse / Partner Name</label>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribSpouse" placeholder="e.g. Spouse / Matrimonial Partner" type="text">
+</div>
+<div>
+<label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Children / Offspring (Comma-separated)</label>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribChildren" placeholder="e.g. Child 1 (b. 2005), Child 2 (b. 2008)" type="text">
+</div>
+</div><div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Archival Notes &amp; Lineage Details</label>
 <textarea class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribNotes" placeholder="Mention spouse name, children, occupation, or historical anecdotes..." rows="2"></textarea>
 </div>
@@ -963,9 +972,7 @@
 <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] rounded uppercase font-semibold">Immediate Plant</span>
 </span>
 </label>
-<p class="text-[11px] text-on-surface-variant mt-1 pl-6">
-    Immediately adds the relative to their branch column with a live badge, attaches them to their botanical canopy, and preserves them in your local browser store!
-  </p>
+<p class="text-[11px] text-on-surface-variant mt-1 pl-6">Immediately adds the relative to their branch column with their offspring, attaches them to their botanical canopy, and preserves them in your local browser store!</p>
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Upload Photo / Archival Document</label>
@@ -1061,7 +1068,163 @@
 <span>Botanical Tree &amp; Multi-Tier Branching Archive</span>
 </div>
 </div>
-</footer>
+</footer><script id="contribute-children-enhancement">
+(function() {
+  // Override submitContributeRecord to capture contribSpouse and contribChildren
+  window.submitContributeRecord = function(e) {
+    e.preventDefault();
+    const name = document.getElementById('contribName').value.trim();
+    const branch = document.getElementById('contribBranch').value;
+    const parent = document.getElementById('contribParent').value.trim();
+    const lifespan = document.getElementById('contribLifespan').value.trim();
+    const location = document.getElementById('contribLocation').value.trim();
+    const spouseInput = document.getElementById('contribSpouse') ? document.getElementById('contribSpouse').value.trim() : '';
+    const childrenInput = document.getElementById('contribChildren') ? document.getElementById('contribChildren').value.trim() : '';
+    const notes = document.getElementById('contribNotes').value.trim();
+    const isInstantLive = document.getElementById('contribInstantLive').checked;
+    const fileInput = document.getElementById('contribFile');
+
+    // Parse comma-delimited children into structured objects
+    let parsedChildren = [];
+    if (childrenInput) {
+      parsedChildren = childrenInput.split(',').map(item => item.trim()).filter(Boolean).map(item => {
+        const match = item.match(/^(.*?)\s*\((.*?)\)$/);
+        if (match) {
+          return { name: match[1].trim(), lifespan: match[2].trim(), grandchildren: [] };
+        }
+        return { name: item, lifespan: 'Offspring Line', grandchildren: [] };
+      });
+    }
+
+    const processSubmission = (photoData = null) => {
+      const uniqueId = 'rel_' + Date.now();
+      const record = {
+        id: uniqueId,
+        name,
+        branch,
+        parent: parent || 'Family Root',
+        lifespan: lifespan || 'Living Lineage Member',
+        location: location || 'Punjab Heritage',
+        spouse: spouseInput || '',
+        childrenRaw: childrenInput || '',
+        children: parsedChildren,
+        notes: notes || 'Contributed family record',
+        photoAttached: photoData ? true : false,
+        dateSubmitted: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+      };
+
+      const adminQueue = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      adminQueue.unshift(record);
+      localStorage.setItem('shajara_contributions', JSON.stringify(adminQueue));
+      if (typeof updatePendingBadge === 'function') updatePendingBadge();
+
+      if (isInstantLive) {
+        plantLiveRelativeIntoTree(record, true);
+      }
+
+      const successEl = document.getElementById('contribSuccessMsg');
+      if (successEl) successEl.classList.remove('hidden');
+      document.getElementById('contributeForm').reset();
+
+      setTimeout(() => {
+        closeContributeModal();
+        showLiveAlertBanner(`🌿 Success! ${name} and ${parsedChildren.length > 0 ? parsedChildren.length + ' offspring' : 'lineage'} planted into ${branch}.`);
+      }, 1000);
+    };
+
+    if (fileInput && fileInput.files && fileInput.files[0]) {
+      const reader = new FileReader();
+      reader.onload = function(evt) { processSubmission(evt.target.result); };
+      reader.onerror = function() { processSubmission(null); };
+      reader.readAsDataURL(fileInput.files[0]);
+    } else {
+      processSubmission(null);
+    }
+  };
+
+  // Enhanced plantLiveRelativeIntoTree honoring offspring and spouse
+  window.plantLiveRelativeIntoTree = function(record, isNewSprout = false) {
+    let spouseText = record.spouse ? `Married to ${record.spouse}` : '';
+    if (record.parent && record.parent !== 'Family Root') {
+      spouseText = (spouseText ? spouseText + ' • ' : '') + `Offspring of ${record.parent}`;
+    }
+    if (record.location) {
+      spouseText = (spouseText ? spouseText + ' • ' : '') + record.location;
+    }
+
+    const nodeChildren = Array.isArray(record.children) && record.children.length > 0 
+      ? record.children 
+      : (record.childrenRaw ? record.childrenRaw.split(',').map(s => ({ name: s.trim(), lifespan: 'Documented Line', grandchildren: [] })) : []);
+
+    DESCENDANTS_DATA[record.id] = {
+      name: record.name,
+      lifespan: record.lifespan,
+      branch: record.branch,
+      spouse: spouseText || 'Living Lineage Member',
+      notes: record.notes,
+      children: nodeChildren
+    };
+
+    // Also link to parent node if found
+    if (record.parent) {
+      const pMatch = Object.keys(DESCENDANTS_DATA).find(k => 
+        DESCENDANTS_DATA[k].name.toLowerCase() === record.parent.toLowerCase()
+      );
+      if (pMatch && DESCENDANTS_DATA[pMatch]) {
+        if (!DESCENDANTS_DATA[pMatch].children) DESCENDANTS_DATA[pMatch].children = [];
+        const alreadyExists = DESCENDANTS_DATA[pMatch].children.some(c => c.name.toLowerCase() === record.name.toLowerCase());
+        if (!alreadyExists) {
+          DESCENDANTS_DATA[pMatch].children.push({
+            name: record.name,
+            lifespan: record.lifespan,
+            grandchildren: nodeChildren
+          });
+        }
+      }
+    }
+
+    const colNum = getColumnNumberFromBranch(record.branch);
+    const container = document.getElementById(`cards-branch-${colNum}`);
+
+    if (container) {
+      const cardBtn = document.createElement('button');
+      cardBtn.type = 'button';
+      cardBtn.onclick = () => openDescendantModal(record.id);
+      cardBtn.className = `descendant-node-pill w-full text-left bg-gradient-to-r from-secondary-container/20 to-surface-container-low hover:bg-surface-container p-2.5 rounded-lg border-2 border-secondary/70 hover:border-secondary transition-all group relative block ${isNewSprout ? 'ring-2 ring-secondary pulse-leaf' : ''}`;
+      cardBtn.id = `live-card-${record.id}`;
+
+      const childPills = nodeChildren.length > 0 
+        ? `<div class="mt-2 flex flex-wrap gap-1">${nodeChildren.slice(0, 3).map(c => `<span class="px-1.5 py-0.5 bg-secondary-fixed text-on-secondary-fixed text-[10px] rounded font-medium">${c.name}</span>`).join('')}${nodeChildren.length > 3 ? `<span class="px-1.5 py-0.5 bg-surface-container-highest text-[10px] rounded">+${nodeChildren.length - 3} more</span>` : ''}</div>`
+        : '';
+
+      cardBtn.innerHTML = `
+        <div class="flex items-start justify-between">
+          <div class="flex items-center gap-1.5">
+            <span class="font-title-lg text-[14px] text-primary group-hover:text-primary-container font-bold">${record.name}</span>
+            <span class="px-1.5 py-0.2 bg-primary text-white text-[9px] font-bold rounded uppercase">🌿 NEW</span>
+          </div>
+          <span class="material-symbols-outlined text-secondary text-[18px] group-hover:scale-110 transition-transform">park</span>
+        </div>
+        <p class="font-body-sm text-[12px] text-on-surface-variant mt-0.5">${record.lifespan}${record.spouse ? ` • m. ${record.spouse}` : ''}</p>
+        ${childPills}
+        <div class="mt-2 flex items-center justify-between border-t border-secondary/20 pt-1.5">
+          <span class="text-[10px] text-secondary font-semibold">${nodeChildren.length > 0 ? `${nodeChildren.length} Child Bough${nodeChildren.length === 1 ? '' : 's'}` : 'Direct Planted Leaf'}</span>
+          <span class="text-[11px] text-secondary font-bold">View Tree →</span>
+        </div>
+      `;
+
+      container.insertBefore(cardBtn, container.firstChild);
+    }
+
+    if (isNewSprout) {
+      const liveList = JSON.parse(localStorage.getItem('shajrah_live_relatives') || '[]');
+      liveList.unshift(record);
+      localStorage.setItem('shajrah_live_relatives', JSON.stringify(liveList));
+      if (typeof updateTotalLineageCounter === 'function') updateTotalLineageCounter();
+    }
+  };
+})();
+</script>
 <!-- ==========================================================================
      [TECHNOLOGY: Vanilla JavaScript (ES6+) Application Logic & Botanical State Engine]
      - Modular client-side architecture without external framework dependencies
