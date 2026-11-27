@@ -1,29 +1,12 @@
-<!DOCTYPE html>
-
-<html lang="en"><!-- ==========================================================================
-     PROJECT: The Subha & Allah Rakhi Heritage Archive & Interactive Shajara
-     DEPLOYMENT: Vercel (Static Web Application & Edge Hosting)
-     SOURCE CONTROL: GitHub (CI/CD Automated Deployment Pipeline)
-     
-     TECHNOLOGY STACK ARCHITECTURE & BREAKDOWN:
-     1. HTML5: Semantic structural markup, SVG tree graphics, accessible dialog elements
-     2. Tailwind CSS (CDN): Utility-first responsive CSS styling, typography, flexbox/grid layout
-     3. Google Fonts: Serif & Sans-serif typography (Playfair Display & Plus Jakarta Sans)
-     4. Vanilla JavaScript (ES6+): Client-side state management, tree rendering, modal management
-     5. LocalStorage API: Client-side persistence for family record contributions & admin submissions
-     6. FontAwesome / SVG Icons: Scalable vector iconography
-     ========================================================================== --><head>
-<!-- [TECHNOLOGY: HTML5 & Meta Standards] Responsive viewport, character encoding, SEO metadata -->
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="web_standard" name="shell-type"/>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="web_standard" name="shell-type">
 <title>The Subha &amp; Allah Rakhi Heritage — Family Shajara &amp; Lineage Archive</title>
-<!-- [TECHNOLOGY: Google Fonts CDN] Heirloom typography pairing (Playfair Display & Sans-serif) -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<!-- [TECHNOLOGY: Custom CSS & Print Media Queries] Print styles for 11x17 Reunion Poster & custom scrollbars -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <style>
     @layer base { 
       html, body { margin: 0; padding: 0; } 
@@ -35,14 +18,7 @@
     ::-webkit-scrollbar-track { background: #f4ede5; }
     ::-webkit-scrollbar-thumb { background: #c1c8c2; border-radius: 4px; }
     ::-webkit-scrollbar-thumb:hover { background: #727973; }
-    @media print {
-      @page { size: 17in 11in landscape; margin: 0.5in; }
-      body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-      header, footer, #clearSearchBtn, button { display: none !important; }
-      main { padding-top: 0 !important; }
-    }
   </style>
-<!-- [TECHNOLOGY: Tailwind CSS Framework via CDN] Utility styling and layout system -->
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <script id="tailwind-config">
     tailwind.config = {
@@ -151,10 +127,8 @@
     };
   </script>
 </head>
-<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
-<!-- [TECHNOLOGY: HTML5 & Tailwind CSS] Fixed Garden Background Overlay with Transparent Watercolor Wash & Botanical Leaves -->
-<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden"><div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20" style="background-image: url('https://lh3.googleusercontent.com/aida/ALJJyrAC_RHoaHKXBroXx-gxjBUbTLy10ETmlx0zaiTC87BmoHmHcgkaCPg8YCC_U4NgH8ySmoCi76OYHlpq_CDnCQFH9Jc3d-gmf1j47HmmJ8SqGeHAD_9jBDsFZrz49DEQHD5NjhxlhDFFKUVQHAjNoYUAVVilL3n-WkKviTz6MkwZvZRJByEwSOksSfvSjyk188aoCjCUORsnEvRYwTTd8OfAs_HFqg6zEmEhNJQl3Din'); filter: saturate(0.85);"></div><div class="absolute inset-0 bg-gradient-to-b from-surface/80 via-transparent to-surface/90"></div><svg class="absolute inset-0 w-full h-full opacity-35 text-secondary/40 fill-none" preserveaspectratio="none" viewbox="0 0 1440 900"><path d="M120 180 C 140 160, 160 170, 170 190 C 160 210, 130 205, 120 180 Z" fill="currentColor" opacity="0.2" transform="rotate(18 145 185)"></path><path d="M145 185 Q 155 175 168 190" stroke="currentColor" stroke-width="1"></path><path d="M1280 240 C 1300 220, 1325 230, 1335 255 C 1320 275, 1290 270, 1280 240 Z" fill="currentColor" opacity="0.18" transform="rotate(-25 1305 245)"></path><path d="M1305 245 Q 1318 238 1332 254" stroke="currentColor" stroke-width="1"></path><path d="M380 620 C 400 600, 420 608, 430 630 C 418 648, 390 642, 380 620 Z" fill="currentColor" opacity="0.15" transform="rotate(35 405 625)"></path><path d="M1050 720 C 1070 700, 1095 710, 1105 735 C 1090 755, 1060 750, 1050 720 Z" fill="currentColor" opacity="0.22" transform="rotate(-12 1075 725)"></path><path d="M720 120 C 738 105, 755 112, 762 130 C 752 145, 728 142, 720 120 Z" fill="currentColor" opacity="0.16" transform="rotate(42 740 125)"></path></svg></div>
-<!-- [TECHNOLOGY: HTML5 Navigation Bar] Sticky header with search, contribute record trigger, print poster, and admin lock -->
+<body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><div class="fixed inset-0 pointer-events-none z-0 overflow-hidden"><div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDU8E-Ca1q6taF45609fx8pab-9R3_Hk79Cs9XTBxvK7iueWBEiSLJND4A2Q2UjNEMIPnndZ1hztoFSats7XKg194RaDvhdBraSqtgG8pXtaSIIOWy18dCWMII_PqiEWITF0vHHTERi1wRGmzyPCDjAzWAZewCEu3F_eFzAtBPSNeTs1C8gew9VUOy680xkd7q1xRbIDvdlVi-gbY-QwOEBw9z3CbFzNhm-xIv9dED6'); filter: saturate(0.85);"></div><div class="absolute inset-0 bg-gradient-to-b from-surface/80 via-transparent to-surface/90"></div><svg class="absolute inset-0 w-full h-full opacity-35 text-secondary/40 fill-none" preserveAspectRatio="none" viewBox="0 0 1440 900"><path d="M120 180 C 140 160, 160 170, 170 190 C 160 210, 130 205, 120 180 Z" fill="currentColor" opacity="0.2" transform="rotate(18 145 185)"></path><path d="M145 185 Q 155 175 168 190" stroke="currentColor" stroke-width="1"></path><path d="M1280 240 C 1300 220, 1325 230, 1335 255 C 1320 275, 1290 270, 1280 240 Z" fill="currentColor" opacity="0.18" transform="rotate(-25 1305 245)"></path><path d="M1305 245 Q 1318 238 1332 254" stroke="currentColor" stroke-width="1"></path><path d="M380 620 C 400 600, 420 608, 430 630 C 418 648, 390 642, 380 620 Z" fill="currentColor" opacity="0.15" transform="rotate(35 405 625)"></path><path d="M1050 720 C 1070 700, 1095 710, 1105 735 C 1090 755, 1060 750, 1050 720 Z" fill="currentColor" opacity="0.22" transform="rotate(-12 1075 725)"></path><path d="M720 120 C 738 105, 755 112, 762 130 C 752 145, 728 142, 720 120 Z" fill="currentColor" opacity="0.16" transform="rotate(42 740 125)"></path></svg></div>
+<!-- ================= TOP HEADER BAR ================= -->
 <header class="fixed top-0 left-0 right-0 w-full z-40 bg-surface/95 backdrop-blur-xl border-b border-surface-container-high shadow-xs">
 <div class="max-w-[1720px] mx-auto px-4 lg:px-6 py-2.5 flex flex-col md:flex-row items-center justify-between gap-3">
 <!-- Brand & Subtitle -->
@@ -173,7 +147,7 @@
 <!-- Quick Search Bar -->
 <div class="relative flex items-center w-full md:w-72 lg:w-96">
 <span class="material-symbols-outlined absolute left-3 text-secondary text-[20px] pointer-events-none">search</span>
-<input class="w-full pl-10 pr-9 py-1.5 bg-surface-container-lowest text-on-surface font-body-sm text-[13px] rounded-lg border border-outline-variant/60 shadow-2xs placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="globalSearchInput" oninput="searchLineageTree(this.value)" placeholder="Search ancestor or descendant..." type="search"/>
+<input class="w-full pl-10 pr-9 py-1.5 bg-surface-container-lowest text-on-surface font-body-sm text-[13px] rounded-lg border border-outline-variant/60 shadow-2xs placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" id="globalSearchInput" oninput="searchLineageTree(this.value)" placeholder="Search ancestor or descendant..." type="search">
 <button class="hidden absolute right-2.5 text-outline hover:text-on-surface text-[16px] material-symbols-outlined" id="clearSearchBtn" onclick="clearSearch()">close</button>
 </div>
 <!-- Action Buttons: Contribute, Admin, Print -->
@@ -190,7 +164,7 @@
 <span class="px-1.5 py-0.2 bg-secondary text-white text-[10px] rounded-full font-bold" id="pendingBadgeCount">2</span>
 </button>
 <!-- Print Poster / Lineage -->
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-secondary-container text-on-secondary-container font-label-md text-label-md rounded-lg hover:bg-secondary-fixed transition-all shadow-2xs" onclick="triggerPrintPoster()" title="Print 11x17 Poster" type="button">
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 bg-secondary-container text-on-secondary-container font-label-md text-label-md rounded-lg hover:bg-secondary-fixed transition-all shadow-2xs" onclick="window.print()" title="Print Pedigree Chart" type="button">
 <span class="material-symbols-outlined text-[18px]">print</span>
 <span class="hidden md:inline">Print Poster</span>
 </button>
@@ -220,7 +194,7 @@
 </div>
 </div>
 </section>
-<!-- [TECHNOLOGY: HTML5 & SVG Vector Connectors] Ancestral keystone trunk (Subha & Allah Rakhi) and genealogical connector lines -->
+<!-- Foundational Ancestral Root Card (Subha & Allah Rakhi) -->
 <section class="max-w-[1720px] mx-auto px-4 lg:px-6 mb-3">
 <div class="flex flex-col items-center">
 <!-- Root Card -->
@@ -247,7 +221,7 @@
 </div>
 <!-- 6-Way Branching SVG Trunk Connector -->
 <div class="w-full max-w-[1600px] h-14 hidden xl:block pointer-events-none mt-1">
-<svg class="w-full h-full text-secondary/40 stroke-current fill-none" preserveaspectratio="none" viewbox="0 0 1200 60">
+<svg class="w-full h-full text-secondary/40 stroke-current fill-none" preserveAspectRatio="none" viewBox="0 0 1200 60">
 <!-- Vertical central drop from Root -->
 <path d="M 600 0 L 600 28" stroke-linecap="round" stroke-width="2.5"></path>
 <!-- Horizontal arterial line across all 6 columns -->
@@ -263,10 +237,10 @@
 </div>
 </div>
 </section>
-<!-- [TECHNOLOGY: Tailwind CSS Responsive 6-Column Grid System] Strict 6 vertical columns for the 6 primary ancestral branches -->
+<!-- ================= 6-COLUMN RESPONSIVE VERTICAL GRID ================= -->
 <section class="max-w-[1720px] mx-auto px-4 lg:px-6 pt-2">
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 items-start">
-<!-- [TECHNOLOGY: HTML5 / Tailwind Components] Column 1: Branch 1 (Hussain Bibi) with individual descendant cards -->
+<!-- ================= COLUMN 1: Hussain Bibi ================= -->
 <div class="branch-column bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-1">
 <!-- Column Header -->
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
@@ -359,7 +333,7 @@
 </button>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 / Tailwind Components] Column 2: Branch 2 (Hassan Bibi) with individual descendant cards -->
+<!-- ================= COLUMN 2: Hassan Bibi ================= -->
 <div class="branch-column bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-2">
 <!-- Column Header -->
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
@@ -435,7 +409,7 @@
 </button>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 / Tailwind Components] Column 3: Branch 3 (Sardar Begum) with individual descendant cards -->
+<!-- ================= COLUMN 3: Sardar Begum ================= -->
 <div class="branch-column bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-3">
 <!-- Column Header -->
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
@@ -532,7 +506,7 @@
 </button>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 / Tailwind Components] Column 4: Branch 4 (Ghulam Fatima) with individual descendant cards -->
+<!-- ================= COLUMN 4: Ghulam Fatima ================= -->
 <div class="branch-column bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-4">
 <!-- Column Header -->
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
@@ -602,7 +576,7 @@
 </button>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 / Tailwind Components] Column 5: Branch 5 (Mumtaz Begum) with individual descendant cards -->
+<!-- ================= COLUMN 5: Mumtaz Begum ================= -->
 <div class="branch-column bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-5">
 <!-- Column Header -->
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
@@ -674,7 +648,7 @@
 </button>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 / Tailwind Components] Column 6: Branch 6 (Ghulam Hussain) with dual-household offspring grouping -->
+<!-- ================= COLUMN 6: Ghulam Hussain ================= -->
 <div class="branch-column bg-surface-container-lowest border border-outline-variant/60 rounded-xl overflow-hidden shadow-xs flex flex-col" id="col-branch-6">
 <!-- Column Header -->
 <div class="bg-primary text-on-primary p-3 border-b-2 border-secondary/40">
@@ -779,7 +753,7 @@
 </div>
 </section>
 </main>
-<!-- [TECHNOLOGY: HTML5 & Tailwind CSS] Interactive Descendant Subtree Popup Modal (Tree Canvas on Click) -->
+<!-- ================= POPUP MODAL 1: INTERACTIVE MULTI-TIER TREE ================= -->
 <div class="hidden fixed inset-0 z-50 overflow-y-auto bg-inverse-surface/65 backdrop-blur-sm p-4 sm:p-6 md:p-10 flex items-center justify-center transition-opacity" id="genealogyModal">
 <div class="relative w-full max-w-4xl bg-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] border border-outline-variant/50">
 <!-- Modal Top Bar -->
@@ -841,7 +815,7 @@
 </div>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 Form & FileReader API] "Contribute Record" Slide-Out Drawer with Photo File Upload Support -->
+<!-- ================= POPUP MODAL 2: CONTRIBUTE RECORD ================= -->
 <div class="hidden fixed inset-0 z-50 overflow-y-auto bg-inverse-surface/65 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center transition-opacity" id="contributeModal">
 <div class="relative w-full max-w-xl bg-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col border border-outline-variant/60">
 <!-- Top Header -->
@@ -863,7 +837,7 @@
 <form class="p-5 space-y-3.5 bg-surface text-on-surface" id="contributeForm" onsubmit="submitContributeRecord(event)">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Full Name of Relative *</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribName" placeholder="e.g. Tariq Mehmood, Fatima Zahra" required="" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribName" placeholder="e.g. Tariq Mehmood, Fatima Zahra" required="" type="text">
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
@@ -879,17 +853,17 @@
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Parent / Direct Ancestor</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribParent" placeholder="e.g. Aslam, Zarina, Akram" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribParent" placeholder="e.g. Aslam, Zarina, Akram" type="text">
 </div>
 </div>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Date of Birth / Lifespan</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLifespan" placeholder="e.g. Born May 14, 1988 or 1952–2018" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLifespan" placeholder="e.g. Born May 14, 1988 or 1952–2018" type="text">
 </div>
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Current City / Residence</label>
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-container" id="contribLocation" placeholder="e.g. Lahore, Kasur, London, Karachi" type="text">
 </div>
 </div>
 <div>
@@ -899,7 +873,7 @@
 <div>
 <label class="block text-xs font-semibold text-primary uppercase tracking-wide mb-1">Upload Photo / Archival Document</label>
 <div class="flex items-center gap-2">
-<input accept="image/*" class="w-full text-xs text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-surface-container-high file:text-primary hover:file:bg-surface-container-highest cursor-pointer border border-dashed border-outline-variant p-2 rounded-lg" id="contribFile" type="file"/>
+<input accept="image/*" class="w-full text-xs text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-surface-container-high file:text-primary hover:file:bg-surface-container-highest cursor-pointer border border-dashed border-outline-variant p-2 rounded-lg" id="contribFile" type="file">
 </div>
 </div>
 <!-- Success notification message container -->
@@ -920,7 +894,7 @@
 </form>
 </div>
 </div>
-<!-- [TECHNOLOGY: HTML5 & Tailwind CSS] "Admin Portal" Approval Dashboard (Passcode Protected: 1890) -->
+<!-- ================= POPUP MODAL 3: ADMIN PORTAL ================= -->
 <div class="hidden fixed inset-0 z-50 overflow-y-auto bg-inverse-surface/65 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center transition-opacity" id="adminModal">
 <div class="relative w-full max-w-3xl bg-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh] border border-outline-variant/60">
 <!-- Top Header -->
@@ -948,7 +922,7 @@
 <p class="text-xs text-on-surface-variant max-w-sm mx-auto mt-1">Please enter the ancestral archive verification passcode (Hint: 1890) to manage pending genealogical rolls.</p>
 </div>
 <div class="max-w-xs mx-auto flex gap-2">
-<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg text-center tracking-widest font-mono focus:outline-none focus:ring-2 focus:ring-primary-container" id="adminPasscode" placeholder="Enter code (1890)" type="password"/>
+<input class="w-full px-3 py-2 text-sm bg-surface-container-lowest border border-outline-variant rounded-lg text-center tracking-widest font-mono focus:outline-none focus:ring-2 focus:ring-primary-container" id="adminPasscode" placeholder="Enter code (1890)" type="password">
 <button class="px-4 py-2 bg-primary text-on-primary text-xs font-semibold rounded-lg hover:bg-primary-container" onclick="verifyAdminPasscode()" type="button">Unlock</button>
 </div>
 <div class="hidden text-xs text-error font-medium" id="passcodeError">Incorrect passcode. Try again.</div>
@@ -991,14 +965,9 @@
 </div>
 </div>
 </footer>
-<!-- ==========================================================================
-     [TECHNOLOGY: Vanilla JavaScript (ES6+) Application Logic & State Engine]
-     - Modular client-side architecture without external framework dependencies
-     - Features: Genealogy Data Store, Tree Graph Renderer, Modal Controller,
-       Search & Filter Engine, LocalStorage Contribution Handler, Admin Passcode Auth
-     ========================================================================== -->
+<!-- ================= GENEALOGY DATA & SCRIPT ENGINE ================= -->
 <script>
-    /* [TECH: ES6 Data Structures] Genealogical Node Registry & Relational Offspring Tree */
+    // Complete detailed hierarchical record database
     const DESCENDANTS_DATA = {
       // BRANCH 1
       'nasir-din': {
@@ -1446,7 +1415,7 @@
       }
     };
 
-    /* [TECH: DOM Manipulation & Event Handling] Descendant Tree Modal Renderer & Dynamic SVG Connectors */
+    // ================= MODAL 1: DESCENDANT TREE =================
     function openDescendantModal(personId) {
       const person = DESCENDANTS_DATA[personId];
       if (!person) return;
@@ -1541,7 +1510,7 @@
       document.body.style.overflow = '';
     }
 
-    /* [TECH: HTML5 FileReader & Base64 Encoding] Photo Attachment Processing for Family Submissions */
+    // ================= MODAL 2: CONTRIBUTE RECORD =================
     function openContributeModal() {
       document.getElementById('contribSuccessMsg').classList.add('hidden');
       document.getElementById('contributeModal').classList.remove('hidden');
@@ -1553,7 +1522,6 @@
       document.body.style.overflow = '';
     }
 
-    /* [TECH: Web Storage API (localStorage)] In-Browser Contributor Submission Queue & Review Pipeline */
     function submitContributeRecord(e) {
       e.preventDefault();
       const name = document.getElementById('contribName').value.trim();
@@ -1562,49 +1530,34 @@
       const lifespan = document.getElementById('contribLifespan').value.trim();
       const location = document.getElementById('contribLocation').value.trim();
       const notes = document.getElementById('contribNotes').value.trim();
-      const fileInput = document.getElementById('contribFile');
 
-      const processSubmission = (photoData = null) => {
-        const newRecord = {
-          id: 'contrib_' + Date.now(),
-          name,
-          branch,
-          parent: parent || 'Unknown',
-          lifespan: lifespan || 'Living / Documented',
-          location: location || 'Not specified',
-          notes: notes || 'No extra notes provided',
-          photoAttached: photoData ? true : false,
-          dateSubmitted: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
-        };
-
-        const existing = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
-        existing.unshift(newRecord);
-        localStorage.setItem('shajara_contributions', JSON.stringify(existing));
-
-        document.getElementById('contribSuccessMsg').classList.remove('hidden');
-        document.getElementById('contributeForm').reset();
-        updatePendingBadge();
-
-        setTimeout(() => {
-          closeContributeModal();
-        }, 2200);
+      const newRecord = {
+        id: 'contrib_' + Date.now(),
+        name,
+        branch,
+        parent: parent || 'Unknown',
+        lifespan: lifespan || 'Living / Documented',
+        location: location || 'Not specified',
+        notes: notes || 'No extra notes provided',
+        dateSubmitted: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
       };
 
-      if (fileInput && fileInput.files && fileInput.files[0]) {
-        const reader = new FileReader();
-        reader.onload = function(evt) {
-          processSubmission(evt.target.result);
-        };
-        reader.onerror = function() {
-          processSubmission(null);
-        };
-        reader.readAsDataURL(fileInput.files[0]);
-      } else {
-        processSubmission(null);
-      }
+      // Save to localStorage
+      const existing = JSON.parse(localStorage.getItem('shajara_contributions') || '[]');
+      existing.unshift(newRecord);
+      localStorage.setItem('shajara_contributions', JSON.stringify(existing));
+
+      // Show success feedback
+      document.getElementById('contribSuccessMsg').classList.remove('hidden');
+      document.getElementById('contributeForm').reset();
+      updatePendingBadge();
+
+      setTimeout(() => {
+        closeContributeModal();
+      }, 2200);
     }
 
-    /* [TECH: Client-side Authentication] Simple Passcode Verification for Admin Portal */
+    // ================= MODAL 3: ADMIN PORTAL =================
     let isAdminAuthenticated = false;
 
     function handleAdminClick() {
@@ -1638,6 +1591,7 @@
       }
     }
 
+    // Enter key to submit passcode
     document.addEventListener('DOMContentLoaded', () => {
       const passInput = document.getElementById('adminPasscode');
       if (passInput) {
@@ -1716,7 +1670,7 @@
         return;
       }
 
-      container.innerHTML = items.map((item) => `
+      container.innerHTML = items.map((item, idx) => `
         <div class="bg-surface-container-low p-3.5 rounded-xl border border-outline-variant/50 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3" id="item_${item.id}">
           <div class="space-y-1">
             <div class="flex items-center gap-2">
@@ -1764,7 +1718,7 @@
       renderAdminList();
     }
 
-    /* [TECH: Real-time Search Engine] Instant Ancestor & Descendant Filtering */
+    // ================= REAL-TIME SEARCH =================
     function searchLineageTree(query) {
       const cleanQuery = query.trim().toLowerCase();
       const clearBtn = document.getElementById('clearSearchBtn');
@@ -1799,12 +1753,7 @@
       input.focus();
     }
 
-    /* [TECH: Window Print API] High-Resolution 11x17 Reunion Poster Print Trigger */
-    function triggerPrintPoster() {
-      window.print();
-    }
-
-    // Modal backdrop dismissal
+    // Backdrop clicks to close modals
     ['genealogyModal', 'contributeModal', 'adminModal'].forEach(id => {
       const el = document.getElementById(id);
       if (el) {
@@ -1817,7 +1766,7 @@
       }
     });
 
-    // Escape keyboard shortcut
+    // Escape key closes open modals
     document.addEventListener('keydown', function(e) {
       if (e.key === 'Escape') {
         closeDescendantModal();
@@ -1826,4 +1775,6 @@
       }
     });
   </script>
+
+
 </body></html>
